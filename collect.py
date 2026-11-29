@@ -549,8 +549,11 @@ def main():
         "arianegroup": arianegroup,
     }
     only = sys.argv[1:]
+    manual = json.loads(MANUAL.read_text(encoding="utf-8")) if MANUAL.exists() else {}
+    # Sources bloquées pour les serveurs GitHub : gérées une fois par mois par Claude via manual.json
+    handled_by_hand = set(manual.get("sources_manuelles", []))
     for name, fn in sources.items():
-        if only and name not in only:
+        if (only and name not in only) or name in handled_by_hand:
             continue
         print(f"→ {name}…", flush=True)
         try:
@@ -563,7 +566,6 @@ def main():
         results += offres
 
     # Corrections manuelles
-    manual = json.loads(MANUAL.read_text(encoding="utf-8")) if MANUAL.exists() else {}
     exclude = set(manual.get("exclure", []))
     results = [o for o in results if o["url"] not in exclude]
     for patch in manual.get("corriger", []):
@@ -591,7 +593,7 @@ def main():
     if OUT.exists():
         old = json.loads(OUT.read_text(encoding="utf-8"))
         failed = [n for n, s in stats.items() if s["retenues"] == 0]
-        kept = [o for o in old.get("offres", []) if o.get("source") in failed]
+        kept = [o for o in old.get("offres", []) if o.get("source") in failed and o.get("source") not in handled_by_hand]
         if kept:
             print(f"   {len(kept)} offres de la semaine précédente conservées pour les sources sans résultat : {failed}")
         uniq += [o for o in kept if o["url"] not in {u["url"] for u in uniq}]
