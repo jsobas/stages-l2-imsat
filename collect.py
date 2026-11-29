@@ -29,10 +29,13 @@ MANUAL = ROOT / "manual.json"
 
 S = requests.Session()
 S.headers.update({
-    "User-Agent": "Mozilla/5.0 (compatible; stages-L2-IMSAT/1.0; usage pedagogique universite de Bordeaux)",
-    "Accept-Language": "fr-FR,fr;q=0.9",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8",
+    "Upgrade-Insecure-Requests": "1",
 })
-PAUSE = 0.4  # secondes entre deux requêtes, pour ménager les sites
+PAUSE = 1.5      # secondes entre deux requêtes, pour ménager les sites
+RETRIES = 4      # nouvelles tentatives en cas de refus temporaire (429, 503…)
 ERRORS = []
 
 
@@ -55,18 +58,37 @@ def html_text(html):
     return clean(main.get_text(" "))
 
 
+def _request(method, url, **kw):
+    """Requête polie : pause entre les appels, et nouvel essai plus tard si le site dit « trop de requêtes »."""
+    wait = 15
+    for attempt in range(RETRIES + 1):
+        time.sleep(PAUSE)
+        r = S.request(method, url, timeout=40, **kw)
+        if r.status_code in (429, 503, 502) and attempt < RETRIES:
+            ra = r.headers.get("Retry-After", "")
+            time.sleep(min(int(ra), 120) if ra.isdigit() else wait)
+            wait *= 2
+            continue
+        r.raise_for_status()
+        return r
+
+
 def get(url, **kw):
-    time.sleep(PAUSE)
-    r = S.get(url, timeout=30, **kw)
-    r.raise_for_status()
-    return r
+    return _request("GET", url, **kw)
 
 
-def post(url, payload):
-    time.sleep(PAUSE)
-    r = S.post(url, json=payload, timeout=30, headers={"Accept": "application/json"})
-    r.raise_for_status()
-    return r.json()
+def post(url, payload, headers=None):
+    h = {"Accept": "application/json", "Content-Type": "application/json"}
+    h.update(headers or {})
+    return _request("POST", url, json=payload, headers=h).json()
+
+
+def warm_up(url):
+    """Visite la page d'accueil du site comme un navigateur (récupère les cookies)."""
+    try:
+        get(url)
+    except Exception as e:
+        ERRORS.append(f"accueil {url}: {e}")
 
 
 # --------------------------------------------------------------------------- critères
@@ -301,7 +323,7 @@ def build(source, entreprise, titre, url, lieu, text, publie="", level_field="")
         "entreprise": entreprise, **lieu,
         "duree": duration_label(good), "debut": deb,
         "niveau": level_label(text, level_field),
-        "specs": specs_for(titre + " " + text),
+        "specs": specs_for(titre) if specs_for(titre) != ["Transverse"] else specs_for(text[:3000]),
         "resume": "", "url": url, "publie": publie, "source": source,
         "statut": "verifier" if (st == "verifier" or lv is None) else "ok",
         "note": " ".join(notes),
@@ -313,22 +335,29 @@ def build(source, entreprise, titre, url, lieu, text, publie="", level_field="")
 
 def workday(source, entreprise, host, tenant, site, queries, public_prefix):
     api = f"https://{host}/wday/cxs/{tenant}/{site}"
+    warm_up(public_prefix)
+    wh = {"Origin": f"https://{host}", "Referer": public_prefix}
     seen, out, rej = set(), [], {}
     for q in queries:
         for off in range(0, 200, 20):
             try:
-                js = post(api + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
+                js = post(api + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q}, headers=wh)
             except Exception as e:
                 ERRORS.append(f"{source} liste '{q}': {e}")
                 break
             posts = js.get("jobPostings") or []
             for p in posts:
                 path = p.get("externalPath")
-                if not path or path in seen or not re.search(r"stag|snr", p.get("title", ""), re.I):
+                title = p.get("title", "")
+                if not path or path in seen or not re.search(r"stag|snr", title, re.I):
                     continue
                 seen.add(path)
+                # On n'ouvre pas les annonces dont le titre vise clairement un Bac+5 ou un métier écarté
+                if re.search(r"ing[ée]nieu|engineer|\bpfe\b|fin d.?[ée]tudes|master", title, re.I) or not domain_ok(title):
+                    rej["titre écarté"] = rej.get("titre écarté", 0) + 1
+                    continue
                 try:
-                    info = get(api + path, headers={"Accept": "application/json"}).json()["jobPostingInfo"]
+                    info = get(api + path, headers={"Accept": "application/json", **wh}).json()["jobPostingInfo"]
                 except Exception as e:
                     ERRORS.append(f"{source} détail {path}: {e}")
                     continue
@@ -358,6 +387,7 @@ def fr_date(iso):
 
 def safran():
     base = "https://www.safran-group.com"
+    warm_up(base + "/fr")
     queries = ["stage bac+2", "stage technicien", "stage BUT", "stage BTS", "stage 2 mois", "stage 3 mois",
                "stage ouvrier", "stage bac+3", "stage IUT", "stage licence"]
     urls = []
@@ -426,6 +456,10 @@ def dassault():
         title = clean((soup.find("h1") or soup.title).get_text()).replace("Dassault Aviation - ", "")
         raw = soup.get_text("\n")
         raw = re.sub(r"[ \t\xa0]+", " ", raw)
+        # La barre de recherche reprend les mêmes libellés (« Type de contrat », « Localisation ») :
+        # on ne lit que le corps de l'offre.
+        k = raw.find("Informations générales")
+        raw = raw[k:] if k >= 0 else raw
 
         def field(name):
             m = re.search(name + r"\s*\n+\s*(.+)", raw)
@@ -453,6 +487,7 @@ def dassault():
 
 def arianegroup():
     base = "https://www.jobteaser.com"
+    warm_up(base + "/fr")
     urls = []
     for page in range(1, 10):
         try:
@@ -504,10 +539,10 @@ def main():
     results, stats = [], {}
     sources = {
         "thales": lambda: workday("thales", "Thales", "thales.wd3.myworkdayjobs.com", "thales", "Careers",
-                                  ["stage technicien", "stage ouvrier", "stage BTS", "stage BUT", "stage bac+2", "stage 2 mois", "stage 3 mois"],
+                                  ["stage technicien", "stage ouvrier", "stage BTS BUT"],
                                   "https://thales.wd3.myworkdayjobs.com/Careers"),
         "airbus": lambda: workday("airbus", "Airbus", "ag.wd3.myworkdayjobs.com", "ag", "Airbus",
-                                  ["SNR 2027", "stage technicien", "stage BTS", "stage BUT", "stage DUT", "stage 3 mois", "stage 2 mois"],
+                                  ["SNR", "stage technicien", "stage BTS BUT DUT"],
                                   "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus"),
         "safran": safran,
         "dassault": dassault,
@@ -555,10 +590,10 @@ def main():
     # Si une source a planté, on garde ses offres de la semaine précédente
     if OUT.exists():
         old = json.loads(OUT.read_text(encoding="utf-8"))
-        failed = [n for n, s in stats.items() if s["annonces_lues"] == 0]
+        failed = [n for n, s in stats.items() if s["retenues"] == 0]
         kept = [o for o in old.get("offres", []) if o.get("source") in failed]
         if kept:
-            print(f"   {len(kept)} offres conservées pour les sources en échec : {failed}")
+            print(f"   {len(kept)} offres de la semaine précédente conservées pour les sources sans résultat : {failed}")
         uniq += [o for o in kept if o["url"] not in {u["url"] for u in uniq}]
 
     mois_fr = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
