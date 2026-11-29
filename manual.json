@@ -1,0 +1,6 @@
+{
+  "_aide": "Corrections manuelles appliquées après chaque collecte. 'exclure' : liste d'URL d'annonces à ne jamais afficher. 'corriger' : modifier des champs d'une annonce trouvée (repérée par son url). 'ajouter' : annonces trouvées à la main (champs : titre, entreprise, ville, region, bm, duree, debut, niveau, specs, url, publie, note).",
+  "exclure": [],
+  "corriger": [],
+  "ajouter": []
+}

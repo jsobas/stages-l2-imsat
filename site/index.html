@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stages L2 IMSAT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE institutional, calm, useful: a university course page for students
+   IDEA université de Bordeaux identity: cyan + café brown, slab serif, 30° obliques
+   PICTURE the list of internship offers itself, under an oblique cyan header band
+   COLOUR white ground, café #3B1C13 ink, cyan #009DE0 lead, beige #E7E2D1 panels, red #E7343F for warnings
+   TYPE Bitter (web substitute of Brix Slab named in the charte) + Source Sans 3
+   LAYOUT header band with oblique edge; filter bar; offers 2 columns >900px; companies table; stack on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16110f);--ink:light-dark(#3B1C13,#efe8e0);--mute:light-dark(#6b5a52,#b7aaa1);--cy:#009DE0;--cyd:light-dark(#0079ad,#4cc3f5);--beige:light-dark(#E7E2D1,#2a221e);--line:light-dark(#d9d2c3,#3a2f29);--red:#E7343F;--card:light-dark(#ffffff,#1e1714)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.btn,.slab{font-family:Bitter,Georgia,serif}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+header{position:relative;background:var(--cy);color:#fff;padding:clamp(28px,4vw,52px) max(5vw,16px) clamp(56px,7vw,92px);clip-path:polygon(0 0,100% 0,100% calc(100% - clamp(28px,4vw,56px)),0 100%)}
+.kicker{font:600 15px "Source Sans 3",sans-serif;margin:0 0 8px;opacity:.95}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+h1{font-size:clamp(32px,4.8vw,50px);line-height:1.05;margin:0 0 12px;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+.lede{margin:0;max-width:64ch;font-size:17px}
+.count{background:#fff;color:#3B1C13;padding:12px 20px;text-align:center;line-height:1;clip-path:polygon(12% 0,100% 0,88% 100%,0 100%);min-width:170px}
+.count b{display:block;font:800 clamp(42px,6vw,60px)/1 Bitter,serif;color:#0079ad}
+.count span{font-size:15px;font-weight:600}
+.crit{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.crit li{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.55);padding:4px 10px;font-size:14px;font-weight:600}
+.filters{padding:4px max(5vw,16px) 18px}
+.frow{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:flex-end}
+.fgroup{display:flex;flex-direction:column;gap:6px}
+.flab{font:700 15px Bitter,serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.btn{font-size:15px;font-weight:600;min-height:42px;padding:6px 14px;border:2px solid var(--cyd);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn[aria-pressed=true]{background:var(--cyd);color:#fff}
+.btn.ghost{border-color:var(--line);color:var(--mute)}
+select{font:16px "Source Sans 3",sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:0;padding:8px 10px;min-height:44px;min-width:240px;max-width:100%}
+select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.hint{font-size:14px;color:var(--mute);margin:12px 0 0}
+main.band{padding-top:12px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--cy);padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;position:relative}
+.card.v{border-top-color:var(--red)}
+.where{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14px;font-weight:600;color:var(--cyd)}
+.where .reg{color:var(--mute);font-weight:400}
+.flag{margin-left:auto;background:var(--red);color:#fff;font-size:13px;font-weight:600;padding:2px 8px}
+.card h3{font-size:21px;line-height:1.2;margin:0}
+.co{font-weight:600;margin:0}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;margin:4px 0 0;font-size:15px}
+.facts dt{font-weight:600;color:var(--mute)}
+.facts dd{margin:0}
+.res{margin:2px 0 0}
+.note{margin:0;font-size:14px;color:var(--mute);border-left:3px solid var(--cy);padding-left:8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tag{font-size:13px;font-weight:600;padding:2px 9px;background:var(--beige);color:var(--ink)}
+.go{font-weight:600;color:var(--cyd);text-decoration:none;align-self:flex-start;padding:4px 0;border-bottom:2px solid currentColor}
+.go:hover{color:var(--ink)}
+.empty{border:2px dashed var(--line);padding:28px;text-align:center}
+section.band{background:var(--beige)}
+h2{font-size:clamp(26px,3.2vw,34px);line-height:1.1;margin:0 0 8px;font-weight:700}
+.intro{max-width:72ch;margin:0 0 18px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--bg)}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Bitter,serif;font-size:15px;color:#fff;background:#3B1C13}
+td.n{white-space:nowrap}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.how h3{font-size:19px;margin:0 0 4px;color:var(--cyd)}
+.how p{margin:0}
+footer{background:#3B1C13;color:#efe8e0;padding:22px max(5vw,16px) 30px;font-size:14px}
+@media(max-width:900px){.list{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.top{grid-template-columns:minmax(0,1fr)}.count{justify-self:start;display:flex;gap:10px;align-items:baseline;clip-path:none}.count b{display:inline}select{min-width:0;width:100%}.fgroup{width:100%}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;flex:none}.flag{margin-left:0}}
+@media(prefers-reduced-motion:no-preference){.card{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">Université de Bordeaux · Licence IMSAT</p>
+    <div class="top">
+      <div>
+        <h1>Offres de stage pour les L2 IMSAT</h1>
+        <p class="lede">Stages en aéronautique en France, sélectionnés pour être compatibles avec le calendrier de la L2 : à partir de début mai, et terminés avant la reprise des cours fin août.</p>
+      </div>
+      <div class="count" aria-live="polite"><b id="n">0</b><span id="nlab">offres affichées</span></div>
+    </div>
+    <ul class="crit">
+      <li>Bac+1 à Bac+3</li>
+      <li>8 semaines minimum</li>
+      <li>4 mois maximum</li>
+      <li>Entre mai et août</li>
+    </ul>
+  </div>
+</header>
+
+<div class="filters" role="search">
+  <div class="wrap">
+    <div class="frow">
+      <div class="fgroup">
+        <span class="flab" id="lab-sp">Future spécialité de L3</span>
+        <div class="chips" id="specs" role="group" aria-labelledby="lab-sp"></div>
+      </div>
+      <div class="fgroup">
+        <label class="flab" for="zone">Localisation</label>
+        <select id="zone"></select>
+      </div>
+      <button class="btn ghost" id="reset" type="button">Tout afficher</button>
+    </div>
+    <p class="hint">Mise à jour : <strong id="maj"></strong>. Nouvelle recherche chaque lundi matin.</p>
+  </div>
+</div>
+
+<main class="band">
+  <div class="wrap">
+    <div class="list" id="list"></div>
+  </div>
+</main>
+
+<section class="band" id="entreprises">
+  <div class="wrap">
+    <h2>Écrire aussi directement aux entreprises</h2>
+    <p class="intro">Peu d'annonces visent des étudiants de Bac+1 à Bac+3 sur la période mai–août : la candidature spontanée reste la voie la plus efficace. Proposez des dates précises (par exemple du 3 mai au 27 août) et une durée de 8 semaines à 4 mois.</p>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>Entreprise</th><th>Site</th><th>Région</th><th>Activité</th><th>Offres ici</th></tr></thead>
+        <tbody id="cos"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap how">
+    <div><h3>D'où viennent les offres</h3><p>Un programme lit chaque lundi les sites carrières de Safran, Airbus, Thales, Dassault Aviation et ArianeGroup (via JobTeaser) et garde les annonces qui respectent les critères. Chaque fiche est un résumé : c'est l'annonce d'origine qui fait foi.</p></div>
+    <div><h3>Début non précisé</h3><p>Beaucoup d'annonces ne donnent pas de date. La durée convient : précisez dans votre candidature que vous êtes disponible de début mai à fin août.</p></div>
+    <div><h3>« À vérifier »</h3><p>La période ou le niveau indiqués par l'annonce ne collent pas exactement avec la L2 (début prévu avant mai, niveau non précisé…). Vérifiez avec l'entreprise avant de candidater.</p></div>
+  </div>
+</div>
+<footer><div class="wrap">Licence IMSAT, université de Bordeaux. Page mise à jour automatiquement chaque lundi. Postulez toujours via l'annonce d'origine.</div></footer>
+
+<script type="application/json" id="entreprises-data">
+[
+{"nom":"Dassault Aviation","m":"dassault","site":"Mérignac, Poitiers, Istres…","reg":"Plusieurs","act":"Avions Rafale et Falcon, assemblage, essais, maintenance"},
+{"nom":"Thales","m":"thales","site":"Mérignac, Châtellerault, Toulouse…","reg":"Plusieurs","act":"Avionique, systèmes aéroportés, électronique"},
+{"nom":"Safran","m":"safran","site":"Bordeaux, Le Haillan, Bordes, Bidos, Niort…","reg":"Plusieurs","act":"Moteurs, trains d'atterrissage, équipements"},
+{"nom":"Airbus Atlantic","m":"airbus atlantic","site":"Rochefort, Nantes, Saint-Nazaire","reg":"Plusieurs","act":"Aérostructures ; stages courts « SNR »"},
+{"nom":"ArianeGroup","m":"arianegroup","site":"Le Haillan, Saint-Médard-en-Jalles","reg":"Nouvelle-Aquitaine","act":"Composites, propulsion, essais"},
+{"nom":"Sabena technics","m":"sabena","site":"Mérignac","reg":"Nouvelle-Aquitaine","act":"Maintenance aéronautique civile et militaire"},
+{"nom":"AIA Bordeaux (SIAé)","m":"aia","site":"Bordeaux","reg":"Nouvelle-Aquitaine","act":"Maintenance des moteurs d'aéronefs militaires"},
+{"nom":"Scalian","m":"scalian","site":"Le Haillan","reg":"Nouvelle-Aquitaine","act":"Ingénierie et conseil"},
+{"nom":"Keolis Bordeaux Métropole","m":"keolis","site":"Bordeaux","reg":"Nouvelle-Aquitaine","act":"Maintenance du réseau de tram et bus"},
+{"nom":"DGA (site de Cazaux)","m":"dga","site":"Cazaux","reg":"Nouvelle-Aquitaine","act":"Essais en vol"},
+{"nom":"CEA CESTA","m":"cea","site":"Le Barp","reg":"Nouvelle-Aquitaine","act":"Recherche (défense)"},
+{"nom":"MPRD","m":"mprd","site":"Artigues-près-Bordeaux","reg":"Nouvelle-Aquitaine","act":"À compléter"},
+{"nom":"Gerac","m":"gerac","site":"Bordeaux / Toulouse","reg":"Plusieurs","act":"À compléter"},
+{"nom":"Air Marine","m":"air marine","site":"Léognan / Saucats","reg":"Nouvelle-Aquitaine","act":"À compléter"},
+{"nom":"Airbus Operations","m":"airbus operations","site":"Toulouse","reg":"Occitanie","act":"Assemblage avions"},
+{"nom":"Airbus Helicopters","m":"airbus helicopters","site":"Marignane","reg":"Provence-Alpes-Côte d'Azur","act":"Hélicoptères"},
+{"nom":"Liebherr-Aerospace","m":"liebherr","site":"Toulouse","reg":"Occitanie","act":"Systèmes d'air pour l'aéronautique"},
+{"nom":"Air France Industries","m":"air france","site":"Roissy, Orly","reg":"Île-de-France","act":"Maintenance aéronautique"}
+]
+</script>
+<script>
+const start=D=>{
+const COS=JSON.parse(document.getElementById('entreprises-data').textContent);
+const SPECS=["Avionique","Structure","Structure composite","Systèmes embarqués","Transverse"];
+const SPLAB={"Transverse":"Maintenance / transverse"};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const $=id=>document.getElementById(id);
+const st={zone:'',specs:new Set()};
+try{const s=JSON.parse(localStorage.getItem('stagesL2v2')||'null');if(s){st.zone=s.zone||'';st.specs=new Set(s.specs||[])}}catch(e){}
+$('maj').textContent=D.maj;
+$('specs').innerHTML=SPECS.map(s=>`<button class="btn" type="button" data-s="${esc(s)}" aria-pressed="false">${esc(SPLAB[s]||s)}</button>`).join('');
+const regs=[...new Set(D.offres.map(o=>o.region))].sort((a,b)=>a==='Nouvelle-Aquitaine'?-1:b==='Nouvelle-Aquitaine'?1:a.localeCompare(b,'fr'));
+$('zone').innerHTML='<option value="">Toute la France</option><option value="bm">Bordeaux Métropole</option>'+regs.map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join('');
+const zoneOk=o=>!st.zone||(st.zone==='bm'?o.bm:o.region===st.zone);
+const card=o=>`<article class="card${o.statut==='verifier'?' v':''}"><div class="where"><span>${esc(o.ville)}</span><span class="reg">${esc(o.region)}</span>${o.statut==='verifier'?'<span class="flag">À vérifier</span>':''}</div><h3>${esc(o.titre)}</h3><p class="co">${esc(o.entreprise)}</p><dl class="facts"><dt>Durée</dt><dd>${esc(o.duree)}</dd><dt>Début</dt><dd>${esc(o.debut)}</dd><dt>Niveau</dt><dd>${esc(o.niveau)}</dd>${o.publie?`<dt>Publiée</dt><dd>${esc(o.publie)}</dd>`:''}</dl>${o.resume?`<p class="res">${esc(o.resume)}</p>`:''}${o.note?`<p class="note">${esc(o.note)}</p>`:''}<div class="tags">${o.specs.map(s=>`<span class="tag">${esc(SPLAB[s]||s)}</span>`).join('')}</div>${/^https:\/\//.test(o.url)?`<a class="go" href="${esc(o.url)}" target="_blank" rel="noopener">Voir l'annonce d'origine →</a>`:''}</article>`;
+const render=()=>{
+  const rows=D.offres.filter(o=>zoneOk(o)&&(!st.specs.size||o.specs.some(s=>st.specs.has(s)))).sort((a,b)=>((a.statut==='verifier')-(b.statut==='verifier'))||((b.region==='Nouvelle-Aquitaine')-(a.region==='Nouvelle-Aquitaine')));
+  $('n').textContent=rows.length;$('nlab').textContent=rows.length>1?'offres affichées':'offre affichée';
+  $('list').innerHTML=rows.length?rows.map(card).join(''):'<div class="empty">Aucune offre pour ces critères cette semaine. Élargissez la localisation ou consultez la liste des entreprises à démarcher ci-dessous.</div>';
+  document.querySelectorAll('#specs .btn').forEach(b=>b.setAttribute('aria-pressed',st.specs.has(b.dataset.s)));
+  $('zone').value=st.zone;
+  try{localStorage.setItem('stagesL2v2',JSON.stringify({zone:st.zone,specs:[...st.specs]}))}catch(e){}
+};
+$('cos').innerHTML=COS.map(c=>{const n=D.offres.filter(o=>norm(o.entreprise).includes(c.m)).length;return `<tr><td data-l="Entreprise"><strong>${esc(c.nom)}</strong></td><td data-l="Site">${esc(c.site)}</td><td data-l="Région">${esc(c.reg)}</td><td data-l="Activité">${esc(c.act)}</td><td data-l="Offres ici" class="n">${n||'—'}</td></tr>`}).join('');
+$('specs').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const s=b.dataset.s;st.specs.has(s)?st.specs.delete(s):st.specs.add(s);render()});
+$('zone').addEventListener('change',e=>{st.zone=e.target.value;render()});
+$('reset').addEventListener('click',()=>{st.zone='';st.specs.clear();render()});
+render();
+};
+fetch('offres.json',{cache:'no-store'}).then(r=>r.json()).then(start).catch(()=>{document.getElementById('list').innerHTML='<div class="empty">Impossible de charger les offres pour le moment. Réessayez plus tard.</div>'});
+</script>
+</body>
+</html>
