@@ -2,6 +2,742 @@
  "maj": "29 novembre 2026",
  "offres": [
   {
+   "id": "thales-aubin-stage-technicien-mthodes-industrielles-f-h-r0345137-1",
+   "titre": "STAGE - Technicien Méthodes Industrielles",
+   "entreprise": "Thales",
+   "ville": "La Ferté-Saint-Aubin (45)",
+   "region": "Centre-Val de Loire",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---Technicien-Mthodes-Industrielles--F-H-_R0345137-1",
+   "publie": "19/10/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": "Demandez une durée de 4 mois au plus."
+  },
+  {
+   "id": "thales-eers-job-cholet-stage-technicien-en-lectronique-f-h-r0342964",
+   "titre": "STAGE - Technicien en électronique",
+   "entreprise": "Thales",
+   "ville": "Cholet (49)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "6 semaines minimum",
+   "debut": "Non précisé",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cholet/STAGE---Technicien-en-lectronique---F-H_R0342964",
+   "publie": "26/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": "Demandez une durée d'au moins 8 semaines."
+  },
+  {
+   "id": "thales-atellerault-stage-ingnieur-support-industriel-f-h-r0345430-1",
+   "titre": "STAGE - Technicien Support Industriel",
+   "entreprise": "Thales",
+   "ville": "Chatellerault (86)",
+   "region": "Nouvelle-Aquitaine",
+   "bm": false,
+   "duree": "3 à 4 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+3",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Chatellerault/STAGE---Ingnieur-Support-Industriel---F-H_R0345430-1",
+   "publie": "26/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-ob-toulouse-stage-technicien-atelier-mcanique-f-h-r0343635-1",
+   "titre": "STAGE - Technicien atelier mécanique",
+   "entreprise": "Thales",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE---Technicien-atelier-mcanique--F-H_R0343635-1",
+   "publie": "28/10/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-et-stage-technicien-lectronique-en-production-f-h-r0343502-1",
+   "titre": "STAGE - Technicien électronique en production",
+   "entreprise": "Thales",
+   "ville": "Cholet (49)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "6 semaines minimum",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cholet/STAGE----Technicien-lectronique-en-production---F-H_R0343502-1",
+   "publie": "26/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": "Demandez une durée d'au moins 8 semaines."
+  },
+  {
+   "id": "thales-rs-job-vendome-stage-technicien-bancs-de-test-f-h-r0344084-1",
+   "titre": "STAGE - Technicien Bancs de test",
+   "entreprise": "Thales",
+   "ville": "Vendome (41)",
+   "region": "Centre-Val de Loire",
+   "bm": false,
+   "duree": "3 à 4 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Vendome/STAGE---Technicien-Bancs-de-test-F-H_R0344084-1",
+   "publie": "30/10/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-technicien-amlioration-continue-et-performance-f-h-r0345148",
+   "titre": "STAGE - Technicien amélioration continue et performance",
+   "entreprise": "Thales",
+   "ville": "La Ferté-Saint-Aubin (45)",
+   "region": "Centre-Val de Loire",
+   "bm": false,
+   "duree": "3 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---Technicien-amlioration-continue-et-performance-F-H_R0345148",
+   "publie": "19/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": "Demandez une durée de 4 mois au plus."
+  },
+  {
+   "id": "thales-let-stage-technicien-test-et-dpannage-hdr-radio-f-h-r0342197",
+   "titre": "STAGE - Technicien test et dépannage HDR RADIO",
+   "entreprise": "Thales",
+   "ville": "Cholet (49)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "6 semaines minimum",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cholet/STAGE---Technicien-test-et-dpannage-HDR-RADIO---F-H_R0342197",
+   "publie": "26/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": "Demandez une durée d'au moins 8 semaines."
+  },
+  {
+   "id": "thales-technicien-test-et-dpannage-hdr-amplificateur-f-h-r0342198-1",
+   "titre": "STAGE - Technicien test et dépannage HDR Amplificateur",
+   "entreprise": "Thales",
+   "ville": "Cholet (49)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "6 semaines minimum",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique",
+    "Systèmes embarqués"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cholet/STAGE---Technicien-test-et-dpannage-HDR-Amplificateur---F-H_R0342198-1",
+   "publie": "26/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": "Demandez une durée d'au moins 8 semaines."
+  },
+  {
+   "id": "thales-chnicien-data-analyst-et-amlioration-continue-h-f-r0345566-1",
+   "titre": "Stage – Technicien – Data Analyst et Amélioration Continue",
+   "entreprise": "Thales",
+   "ville": "Cannes (06)",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "bm": false,
+   "duree": "4 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cannes/Stage---Technicien---Data-Analyst-et-Amlioration-Continue----H-F-_R0345566-1",
+   "publie": "02/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-e-modules-de-formation-pour-des-quipements-rf-f-h-r0344759-1",
+   "titre": "STAGE – Technicien Création de modules de formation pour des équipements RF",
+   "entreprise": "Thales",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE---Technicien-Cration-de-modules-de-formation-pour-des-quipements-RF---F-H_R0344759-1",
+   "publie": "02/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-brication-d-outillages-pour-bancs-de-tests-rf-f-h-r0343774-1",
+   "titre": "STAGE – Technicien conception et fabrication d'outillages pour Bancs de tests RF",
+   "entreprise": "Thales",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE---Technicien-conception-et-fabrication-d-outillages-pour-Bancs-de-tests-RF--F-H_R0343774-1",
+   "publie": "29/10/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-d-un-moyen-de-mesure-de-jauges-de-contrainte-h-f-r0344196-1",
+   "titre": "Stage – Technicien Mise en place d'un moyen de mesure de jauges de contrainte",
+   "entreprise": "Thales",
+   "ville": "Sophia Antipolis (06)",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "bm": false,
+   "duree": "2 à 3 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+3",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Sophia-Antipolis/Stage---Technicien-Mise-en-place-d-un-moyen-de-mesure-de-jauges-de-contrainte----H-F-_R0344196-1",
+   "publie": "21/10/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-spection-et-de-mesure-des-instruments-d-optique-h-f-r0342407",
+   "titre": "Stage – Technicien développement de supports de formation d’outils d’inspection et de mesure des instruments d’optique",
+   "entreprise": "Thales",
+   "ville": "Cannes (06)",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "bm": false,
+   "duree": "3 à 4 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cannes/Stage---Technicien-dveloppement-de-supports-de-formation-d-outils-d-inspection-et-de-mesure-des-instruments-d-optique----H-F-_R0342407",
+   "publie": "28/10/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-stagiaire-technicien-mesure-pour-tir-de-dtonique-r0341708-1",
+   "titre": "Stagiaire – Technicien mesure pour tir de détonique",
+   "entreprise": "Thales",
+   "ville": "La Ferté-Saint-Aubin (45)",
+   "region": "Centre-Val de Loire",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/Stagiaire---Technicien-mesure-pour-tir-de-dtonique_R0341708-1",
+   "publie": "12/10/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": "Demandez une durée de 4 mois au plus."
+  },
+  {
+   "id": "thales-la-fert-saint-aubin-stage-hse-radioprotection-f-h-r0344280-1",
+   "titre": "STAGE - HSE Radioprotection",
+   "entreprise": "Thales",
+   "ville": "La Ferté-Saint-Aubin (45)",
+   "region": "Centre-Val de Loire",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Non précisé",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---HSE-Radioprotection-F-H_R0344280-1",
+   "publie": "22/10/2026",
+   "source": "thales",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Niveau non précisé dans l'annonce."
+  },
+  {
+   "id": "thales-ulouse-stage-gestion-de-composants-lectroniques-f-h-r0341962",
+   "titre": "STAGE OUVRIER - Gestion de composants électroniques",
+   "entreprise": "Thales",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "2 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE--Gestion-de-composants-lectroniques---F-H_R0341962",
+   "publie": "23/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-age-conception-mcanique-et-simulation-thermique-f-h-r0342130",
+   "titre": "STAGE - Conception mécanique et Simulation Thermique",
+   "entreprise": "Thales",
+   "ville": "La Ferté-Saint-Aubin (45)",
+   "region": "Centre-Val de Loire",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---Conception-mcanique-et-Simulation-Thermique-F-H_R0342130",
+   "publie": "19/11/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "thales-s-processus-dans-un-laboratoire-d-lectronique-f-h-r0345180-1",
+   "titre": "STAGE - Suivi métrologique et optimisation des processus dans un laboratoire d'électronique",
+   "entreprise": "Thales",
+   "ville": "La Ferté-Saint-Aubin (45)",
+   "region": "Centre-Val de Loire",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---Suivi-mtrologique-et-optimisation-des-processus-dans-un-laboratoire-d-lectronique-F-H_R0345180-1",
+   "publie": "23/10/2026",
+   "source": "thales",
+   "statut": "ok",
+   "note": "Demandez une durée de 4 mois au plus."
+  },
+  {
+   "id": "thales-modlisation-vhicules-pour-tude-de-vulnrabilit-f-h-r0345157-1",
+   "titre": "STAGE - Conception mécanique modélisation véhicules pour étude de vulnérabilité",
+   "entreprise": "Thales",
+   "ville": "La Ferté-Saint-Aubin (45)",
+   "region": "Centre-Val de Loire",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Non précisé",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---Conception-mcanique-modlisation-vhicules-pour-tude-de-vulnrabilit--F-H-_R0345157-1",
+   "publie": "29/10/2026",
+   "source": "thales",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Niveau non précisé dans l'annonce."
+  },
+  {
+   "id": "airbus-area-snr-2027-maintenance-industrielle-all-gender-jr10434233",
+   "titre": "SNR 2027 - Maintenance Industrielle (ALL GENDER)",
+   "entreprise": "Airbus Atlantic",
+   "ville": "Nantes (44)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "4 à 8 semaines",
+   "debut": "Non précisé",
+   "niveau": "Non précisé",
+   "specs": [
+    "Avionique",
+    "Systèmes embarqués",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Nantes-Area/SNR-2027---Maintenance-Industrielle--ALL-GENDER-_JR10434233",
+   "publie": "05/11/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Demandez une durée d'au moins 8 semaines. Niveau non précisé dans l'annonce."
+  },
+  {
+   "id": "airbus-a-snr-2027-technicien-de-maintenance-all-gender-jr10430313-1",
+   "titre": "SNR 2027 - Technicien de maintenance (ALL GENDER)",
+   "entreprise": "Airbus Atlantic",
+   "ville": "Nantes (44)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "4 à 8 semaines",
+   "debut": "Janvier 2027 (ajustable)",
+   "niveau": "Non précisé",
+   "specs": [
+    "Avionique",
+    "Systèmes embarqués",
+    "Structure composite",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Nantes-Area/SNR-2027---Technicien-de-maintenance--ALL-GENDER-_JR10430313-1",
+   "publie": "05/11/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Demandez une durée d'au moins 8 semaines. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
+  },
+  {
+   "id": "airbus-e-gestion-interne-lyce-airbus-atlantic-all-gender-jr10447502",
+   "titre": "SNR 2027 – Digitalisation outils de gestion interne Lycée Airbus Atlantic (ALL GENDER)",
+   "entreprise": "Airbus Atlantic",
+   "ville": "Méaulte (80)",
+   "region": "Hauts-de-France",
+   "bm": false,
+   "duree": "4 à 8 semaines",
+   "debut": "Non précisé",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Systèmes embarqués",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Maulte-Area/SNR-2027---Digitalisation-outils-de-gestion-interne-Lyce-Airbus-Atlantic--ALL-GENDER-_JR10447502",
+   "publie": "15/10/2026",
+   "source": "airbus",
+   "statut": "ok",
+   "note": "Demandez une durée d'au moins 8 semaines."
+  },
+  {
+   "id": "airbus-atelier-de-fabrication-numrique-fablab-all-gender-jr10447490",
+   "titre": "SNR 2027 – Assistant technique Atelier de Fabrication Numérique (FabLab) (ALL GENDER)",
+   "entreprise": "Airbus Atlantic",
+   "ville": "Méaulte (80)",
+   "region": "Hauts-de-France",
+   "bm": false,
+   "duree": "4 à 8 semaines",
+   "debut": "Non précisé",
+   "niveau": "Bac+2",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Maulte-Area/SNR-2027---Assistant-technique-Atelier-de-Fabrication-Numrique--FabLab---ALL-GENDER-_JR10447490",
+   "publie": "15/10/2026",
+   "source": "airbus",
+   "statut": "ok",
+   "note": "Demandez une durée d'au moins 8 semaines."
+  },
+  {
+   "id": "airbus-e-2027-animateur-qualit-structure-a350-all-gender-jr10446994",
+   "titre": "STAGE 2027 - Animateur Qualité - Structure A350 (ALL GENDER)",
+   "entreprise": "Airbus Atlantic",
+   "ville": "Saint Nazaire (44)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Janvier 2027 (ajustable)",
+   "niveau": "Bac+2",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Animateur-Qualit---Structure-A350--ALL-GENDER-_JR10446994",
+   "publie": "26/11/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "airbus-2027-ingnieur-en-amlioration-continue-all-gender-jr10438609",
+   "titre": "Stage 2027 - Technicien Amélioration Continue (ALL GENDER)",
+   "entreprise": "Airbus Atlantic",
+   "ville": "Méaulte (80)",
+   "region": "Hauts-de-France",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Mars 2027 (ajustable)",
+   "niveau": "Bac+3",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Maulte-Area/Stage-2027---Ingnieur-en-Amlioration-Continue--ALL-GENDER-_JR10438609",
+   "publie": "17/11/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "airbus-arseille-area-stage-2027-technicien-essai-sol-h-f-jr10441866",
+   "titre": "Stage 2027 - Technicien Essai Sol (h/f)",
+   "entreprise": "Airbus Helicopters",
+   "ville": "Marseille (13)",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "bm": false,
+   "duree": "2 à 4 mois",
+   "debut": "Janvier 2027 (ajustable)",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Marseille-Area/Stage-2027---Technicien-Essai-Sol--h-f-_JR10441866",
+   "publie": "10/11/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "airbus-arseille-area-stage-2027-technicien-essai-sol-h-f-jr10441876",
+   "titre": "Stage 2027 - Technicien Essai Sol",
+   "entreprise": "Airbus Helicopters",
+   "ville": "Marseille (13)",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "bm": false,
+   "duree": "2 à 4 mois",
+   "debut": "Janvier 2027 (ajustable)",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Marseille-Area/Stage-2027---Technicien-Essai-Sol--H-F-_JR10441876",
+   "publie": "10/11/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "airbus-ptimisation-de-processus-en-production-all-gender-jr10446376",
+   "titre": "STAGE 2027 - Technicien Méthode - Optimisation de processus en production (ALL GENDER)",
+   "entreprise": "Airbus Atlantic",
+   "ville": "Nantes (44)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Mars 2027 (ajustable)",
+   "niveau": "Bac+3",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Nantes-Area/STAGE-2027---Technicien-Mthode---Optimisation-de-processus-en-production--ALL-GENDER-_JR10446376",
+   "publie": "06/11/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "airbus-i-maintenance-obsolescence-via-skywise-all-gender-jr10444443",
+   "titre": "STAGE 2027 -Automatisation suivi maintenance & obsolescence via Skywise (ALL GENDER)",
+   "entreprise": "Airbus Atlantic",
+   "ville": "Saint Nazaire (44)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "3 à 4 mois",
+   "debut": "Mars 2027 (ajustable)",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Systèmes embarqués"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Saint-Nazaire-Area/STAGE-2027--Automatisation-suivi-maintenance---obsolescence-via-Skywise--ALL-GENDER-_JR10444443",
+   "publie": "21/10/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "airbus-nt-de-ressource-des-quipes-conceptions-essais-f-h-jr10445599",
+   "titre": "STAGE 2027 - Développement d'un Chatbot de management de Ressource des équipes Conceptions Essais (f/h)",
+   "entreprise": "Airbus Operations",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Janvier 2027 (ajustable)",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Toulouse-Area/STAGE-2027---Dveloppement-d-un-Chatbot-de-management-de-Ressource-des-quipes-Conceptions-Essais--f-h-_JR10445599",
+   "publie": "14/10/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "dassault-mploi-stage-technicien-maintenance-et-energie-f-h-16089-aspx",
+   "titre": "Stage technicien maintenance et énergie",
+   "entreprise": "Dassault Aviation",
+   "ville": "Mérignac (33)",
+   "region": "Nouvelle-Aquitaine",
+   "bm": true,
+   "duree": "4 mois",
+   "debut": "Non précisé",
+   "niveau": "Stage BTS2/DUT2",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-technicien-maintenance-et-energie-f-h_16089.aspx",
+   "publie": "",
+   "source": "dassault",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "dassault-optimisation-de-fiches-de-controle-reception-f-h-15929-aspx",
+   "titre": "Stage Création et optimisation de fiches de contrôle réception",
+   "entreprise": "Dassault Aviation",
+   "ville": "Poitiers (86)",
+   "region": "Nouvelle-Aquitaine",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Non précisé",
+   "niveau": "Stage BTS2/DUT2",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-creation-et-optimisation-de-fiches-de-controle-reception-f-h_15929.aspx",
+   "publie": "",
+   "source": "dassault",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "dassault-rvi-et-de-la-mise-a-disposition-de-composants-f-h-16008-aspx",
+   "titre": "Stage \"Optimisation du servi et de la mise à disposition de composants\"",
+   "entreprise": "Dassault Aviation",
+   "ville": "Biarritz (64)",
+   "region": "Nouvelle-Aquitaine",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Non précisé",
+   "niveau": "Stage BTS2/DUT2",
+   "specs": [
+    "Structure composite",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-optimisation-du-servi-et-de-la-mise-a-disposition-de-composants-f-h_16008.aspx",
+   "publie": "",
+   "source": "dassault",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "dassault-r-restructuration-d-une-base-de-connaissances-f-h-15273-aspx",
+   "titre": "Stage de content manager - restructuration d'une base de connaissances",
+   "entreprise": "Dassault Aviation",
+   "ville": "Mérignac (33)",
+   "region": "Nouvelle-Aquitaine",
+   "bm": true,
+   "duree": "3 mois",
+   "debut": "Non précisé",
+   "niveau": "Stage BTS2/DUT2",
+   "specs": [
+    "Transverse"
+   ],
+   "resume": "",
+   "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-de-content-manager-restructuration-d-une-base-de-connaissances-f-h_15273.aspx",
+   "publie": "",
+   "source": "dassault",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "dassault-ation-maitrise-des-outils-coupants-en-atelier-f-h-15848-aspx",
+   "titre": "Stage Bureau d'industrialisation - Maitrise des outils coupants en atelier",
+   "entreprise": "Dassault Aviation",
+   "ville": "Poitiers (86)",
+   "region": "Nouvelle-Aquitaine",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Non précisé",
+   "niveau": "Stage BTS2/DUT2",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-bureau-d-industrialisation-maitrise-des-outils-coupants-en-atelier-f-h_15848.aspx",
+   "publie": "",
+   "source": "dassault",
+   "statut": "ok",
+   "note": ""
+  },
+  {
    "id": "safran-projeteur-bordes",
    "titre": "Stage projeteur au bureau d'études",
    "entreprise": "Safran Helicopter Engines",
@@ -103,27 +839,6 @@
    "source": "arianegroup"
   },
   {
-   "id": "thales-support-industriel-chatellerault",
-   "titre": "Technicien support industriel",
-   "entreprise": "Thales",
-   "ville": "Châtellerault (86)",
-   "region": "Nouvelle-Aquitaine",
-   "bm": false,
-   "duree": "3 à 4 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+3 (1re année d'école d'ingénieur ou équivalent)",
-   "specs": [
-    "Avionique",
-    "Transverse"
-   ],
-   "resume": "Support terrain à la production sur un site de réparation avionique et de centrales inertielles.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Chatellerault/STAGE---Ingnieur-Support-Industriel---F-H_R0345430-1",
-   "publie": "26/11/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
-  },
-  {
    "id": "safran-sse-saint-benoit",
    "titre": "Analyse des risques SSE aux postes de l'atelier",
    "entreprise": "Safran Electronics & Defense",
@@ -142,108 +857,6 @@
    "statut": "ok",
    "note": "Durée déduite du déroulé décrit dans l'annonce.",
    "source": "safran"
-  },
-  {
-   "id": "ah-essai-sol-1",
-   "titre": "Technicien essais sol",
-   "entreprise": "Airbus Helicopters",
-   "ville": "Marignane (13)",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "bm": false,
-   "duree": "2 à 4 mois",
-   "debut": "Idéalement janvier 2027 (ajustable)",
-   "niveau": "Bac+2 / Bac+3 en aéronautique",
-   "specs": [
-    "Avionique",
-    "Systèmes embarqués"
-   ],
-   "resume": "Vérifier au sol le bon fonctionnement des systèmes embarqués avant la mise en vol, au sein du département System Test.",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Marseille-Area/Stage-2027---Technicien-Essai-Sol--h-f-_JR10441866",
-   "publie": "10/11/2026",
-   "statut": "ok",
-   "note": "Période indicative : proposez mai–août. Habilitation de sécurité requise.",
-   "source": "airbus"
-  },
-  {
-   "id": "ah-essai-sol-2",
-   "titre": "Technicien essais sol (profil avionique)",
-   "entreprise": "Airbus Helicopters",
-   "ville": "Marignane (13)",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "bm": false,
-   "duree": "2 à 4 mois",
-   "debut": "Idéalement janvier 2027 (ajustable)",
-   "niveau": "Bac+2 / Bac+3 en avionique",
-   "specs": [
-    "Avionique",
-    "Systèmes embarqués"
-   ],
-   "resume": "Participer aux essais en chaîne de production et utiliser les moyens d'essais avionique.",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Marseille-Area/Stage-2027---Technicien-Essai-Sol--H-F-_JR10441876",
-   "publie": "10/11/2026",
-   "statut": "ok",
-   "note": "Période indicative : proposez mai–août. Habilitation de sécurité requise.",
-   "source": "airbus"
-  },
-  {
-   "id": "thales-jauges-sophia",
-   "titre": "Mise en place d'un moyen de mesure par jauges de contrainte",
-   "entreprise": "Thales",
-   "ville": "Sophia Antipolis (06)",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "bm": false,
-   "duree": "2 à 3 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+3 (physique)",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "Mettre en place un banc de mesure par jauges de contrainte.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Sophia-Antipolis/Stage---Technicien-Mise-en-place-d-un-moyen-de-mesure-de-jauges-de-contrainte----H-F-_R0344196-1",
-   "publie": "21/10/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
-  },
-  {
-   "id": "thales-usinage-cannes",
-   "titre": "Moyen d'usinage pour l'intégration d'instruments d'optique spatiaux",
-   "entreprise": "Thales",
-   "ville": "Cannes (06)",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "bm": false,
-   "duree": "3 à 4 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 / Bac+3 (mécanique)",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "Étudier un moyen d'usinage pour réduire les délais d'intégration d'instruments d'optique spatiaux.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cannes/Stage---Technicien-Etude-d-un-moyen-d-usinage-pour-optimiser-nos-dlais-d-intgration-des-instruments-d-optique-spatiaux----H-F-_R0343567-1",
-   "publie": "28/10/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
-  },
-  {
-   "id": "thales-formation-inspection-cannes",
-   "titre": "Supports de formation aux outils d'inspection et de mesure",
-   "entreprise": "Thales",
-   "ville": "Cannes (06)",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "bm": false,
-   "duree": "3 à 4 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 / Bac+3 (mécanique, physique)",
-   "specs": [
-    "Transverse"
-   ],
-   "resume": "Créer des supports de formation sur les outils d'inspection et de mesure d'instruments d'optique.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cannes/Stage---Technicien-dveloppement-de-supports-de-formation-d-outils-d-inspection-et-de-mesure-des-instruments-d-optique----H-F-_R0342407",
-   "publie": "28/10/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
   },
   {
    "id": "safran-ados-be-sassenage",
@@ -284,303 +897,27 @@
    "statut": "ok",
    "note": "",
    "source": "safran"
-  },
-  {
-   "id": "thales-composants-toulouse",
-   "titre": "Stage ouvrier – gestion de composants électroniques",
-   "entreprise": "Thales",
-   "ville": "Toulouse (31)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "2 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 (électronique)",
-   "specs": [
-    "Avionique"
-   ],
-   "resume": "Organiser le stockage des composants d'un laboratoire de R&D électronique : identification, étiquetage, suivi.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE--Gestion-de-composants-lectroniques---F-H_R0341962",
-   "publie": "23/11/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
-  },
-  {
-   "id": "thales-atelier-meca-toulouse-3m",
-   "titre": "Technicien atelier mécanique",
-   "entreprise": "Thales",
-   "ville": "Toulouse (31)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+3 (BUT Génie mécanique, fabrication)",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "Fabriquer des pièces unitaires ou en petites séries à partir de données CAO et FAO.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE---Technicien-atelier-mcanique--F-H_R0343635-1",
-   "publie": "28/10/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
-  },
-  {
-   "id": "thales-atelier-meca-toulouse-2m",
-   "titre": "Technicien atelier mécanique (BTS)",
-   "entreprise": "Thales",
-   "ville": "Toulouse (31)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "2 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 (BTS CPRP)",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "Réalisation complète de pièces mécaniques et intégration de nouveaux moyens à l'atelier.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE---Technicien-atelier-mcanique---F-H_R0343685-1",
-   "publie": "29/10/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
-  },
-  {
-   "id": "thales-outillages-rf-toulouse",
-   "titre": "Conception et fabrication d'outillages pour bancs de tests RF",
-   "entreprise": "Thales",
-   "ville": "Toulouse (31)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+3 (BUT Génie mécanique)",
-   "specs": [
-    "Structure",
-    "Avionique"
-   ],
-   "resume": "Concevoir et fabriquer des outillages pour les bancs de test d'équipements radiofréquence.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE---Technicien-conception-et-fabrication-d-outillages-pour-Bancs-de-tests-RF--F-H_R0343774-1",
-   "publie": "29/10/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
-  },
-  {
-   "id": "thales-formation-rf-toulouse",
-   "titre": "Modules de formation pour des équipements RF",
-   "entreprise": "Thales",
-   "ville": "Toulouse (31)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 (BUT GEII ou Mesures physiques)",
-   "specs": [
-    "Avionique"
-   ],
-   "resume": "Formaliser les méthodes de réglage et de test d'équipements radiofréquence sous forme de modules de formation.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE---Technicien-Cration-de-modules-de-formation-pour-des-quipements-RF---F-H_R0344759-1",
-   "publie": "02/11/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
-  },
-  {
-   "id": "thales-bancs-test-vendome",
-   "titre": "Technicien bancs de test",
-   "entreprise": "Thales",
-   "ville": "Vendôme (41)",
-   "region": "Centre-Val de Loire",
-   "bm": false,
-   "duree": "3 à 4 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 / Bac+3 (BUT Informatique ou GEII)",
-   "specs": [
-    "Systèmes embarqués",
-    "Avionique"
-   ],
-   "resume": "Faire évoluer des bancs de test, avec stockage et gestion des données de mesure.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Vendome/STAGE---Technicien-Bancs-de-test-F-H_R0344084-1",
-   "publie": "30/10/2026",
-   "statut": "ok",
-   "note": "",
-   "source": "thales"
-  },
-  {
-   "id": "thales-amelioration-continue-ferte",
-   "titre": "Technicien amélioration continue et performance",
-   "entreprise": "Thales",
-   "ville": "La Ferté-Saint-Aubin (45)",
-   "region": "Centre-Val de Loire",
-   "bm": false,
-   "duree": "3 à 6 mois",
-   "debut": "Non précisé",
-   "niveau": "BTS / BUT (lean, gestion de production)",
-   "specs": [
-    "Transverse"
-   ],
-   "resume": "Amélioration continue et performance industrielle sur un site de production.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---Technicien-amlioration-continue-et-performance-F-H_R0345148",
-   "publie": "19/11/2026",
-   "statut": "ok",
-   "note": "Demandez 3 à 4 mois.",
-   "source": "thales"
-  },
-  {
-   "id": "thales-methodes-ferte",
-   "titre": "Technicien méthodes industrielles",
-   "entreprise": "Thales",
-   "ville": "La Ferté-Saint-Aubin (45)",
-   "region": "Centre-Val de Loire",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Non précisé",
-   "niveau": "Licence pro / BUT (production)",
-   "specs": [
-    "Transverse"
-   ],
-   "resume": "Contribuer à l'amélioration des processus de fabrication avec l'équipe industrialisation.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---Technicien-Mthodes-Industrielles--F-H-_R0345137-1",
-   "publie": "19/10/2026",
-   "statut": "ok",
-   "note": "Demandez la durée minimale de 4 mois.",
-   "source": "thales"
-  },
-  {
-   "id": "thales-hdr-ampli-cholet",
-   "titre": "Technicien test et dépannage – amplificateurs HDR",
-   "entreprise": "Thales",
-   "ville": "Cholet (49)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "6 semaines minimum",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 (BTS SN, BTS CIEL, BUT GEII)",
-   "specs": [
-    "Avionique",
-    "Systèmes embarqués"
-   ],
-   "resume": "Tester et dépanner des amplificateurs de radios de communication.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cholet/STAGE---Technicien-test-et-dpannage-HDR-Amplificateur---F-H_R0342198-1",
-   "publie": "26/11/2026",
-   "statut": "ok",
-   "note": "Durée minimale de 6 semaines : demandez 8 semaines ou plus.",
-   "source": "thales"
-  },
-  {
-   "id": "thales-hdr-radio-cholet",
-   "titre": "Technicien test et dépannage – radios HDR",
-   "entreprise": "Thales",
-   "ville": "Cholet (49)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "6 semaines minimum",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 (BTS SN, BTS CIEL, BUT GEII)",
-   "specs": [
-    "Avionique",
-    "Systèmes embarqués"
-   ],
-   "resume": "Tester et dépanner des postes radio de communication.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cholet/STAGE---Technicien-test-et-dpannage-HDR-RADIO---F-H_R0342197",
-   "publie": "26/11/2026",
-   "statut": "ok",
-   "note": "Durée minimale de 6 semaines : demandez 8 semaines ou plus.",
-   "source": "thales"
-  },
-  {
-   "id": "thales-electronique-cholet",
-   "titre": "Technicien en électronique",
-   "entreprise": "Thales",
-   "ville": "Cholet (49)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "6 semaines minimum",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 / Bac+3 (électronique, GEII, CIEL, Mesures physiques)",
-   "specs": [
-    "Avionique",
-    "Systèmes embarqués"
-   ],
-   "resume": "Stage de technicien en électronique sur un site de production d'équipements de communication.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cholet/STAGE---Technicien-en-lectronique---F-H_R0342964",
-   "publie": "26/11/2026",
-   "statut": "ok",
-   "note": "Durée minimale de 6 semaines : demandez 8 semaines ou plus.",
-   "source": "thales"
-  },
-  {
-   "id": "thales-electronique-prod-cholet",
-   "titre": "Technicien électronique en production",
-   "entreprise": "Thales",
-   "ville": "Cholet (49)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "6 semaines minimum",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 (BTS CIEL, BUT GEII)",
-   "specs": [
-    "Avionique"
-   ],
-   "resume": "Contribuer à la production de cartes et équipements électroniques.",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cholet/STAGE---Technicien-lectronique-en-production---F-H_R0343486-1",
-   "publie": "26/11/2026",
-   "statut": "ok",
-   "note": "Deux offres identiques sont publiées. Demandez 8 semaines ou plus.",
-   "source": "thales"
-  },
-  {
-   "id": "airbus-composites-nantes",
-   "titre": "Développement de matériaux composites",
-   "entreprise": "Airbus Atlantic",
-   "ville": "Nantes (44)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "3 à 4 mois",
-   "debut": "Avril 2027 (ajustable)",
-   "niveau": "Bac+3 / Bac+4",
-   "specs": [
-    "Structure composite"
-   ],
-   "resume": "Observer les procédés composites et tester la transformation de matières issues des chutes de production.",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Nantes-Area/STAGE-2027---Dveloppement-de-matriaux-composites--ALL-GENDER-_JR10443520",
-   "publie": "05/11/2026",
-   "statut": "ok",
-   "note": "Début prévu en avril, date ajustable : proposez mai.",
-   "source": "airbus"
-  },
-  {
-   "id": "airbus-logistique-nantes",
-   "titre": "Optimisation des moyens logistiques de l'usine",
-   "entreprise": "Airbus Atlantic",
-   "ville": "Nantes (44)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Février 2027 (ajustable)",
-   "niveau": "Bac+2 / Bac+3 (BUT GMP, QLIO)",
-   "specs": [
-    "Transverse"
-   ],
-   "resume": "Optimiser les moyens logistiques de l'usine de Nantes.",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Nantes-Area/STAGE-2027---Optimisation-des-moyens-logistiques--ALL-GENDER-_JR10446214",
-   "publie": "04/11/2026",
-   "statut": "verifier",
-   "note": "Début prévu en février : vérifiez si mai est possible.",
-   "source": "airbus"
   }
  ],
  "stats": {
   "thales": {
-   "annonces_lues": 0,
-   "retenues": 0,
-   "rejets": {}
+   "annonces_lues": 92,
+   "retenues": 22,
+   "rejets": {
+    "durée inconnue": 4,
+    "titre écarté": 39,
+    "niveau": 18,
+    "durée": 8
+   }
   },
   "airbus": {
-   "annonces_lues": 0,
-   "retenues": 0,
-   "rejets": {}
+   "annonces_lues": 23,
+   "retenues": 13,
+   "rejets": {
+    "niveau": 5,
+    "titre écarté": 4,
+    "durée": 1
+   }
   },
   "safran": {
    "annonces_lues": 0,
@@ -589,8 +926,13 @@
   },
   "dassault": {
    "annonces_lues": 30,
-   "retenues": 0,
-   "rejets": {}
+   "retenues": 5,
+   "rejets": {
+    "niveau": 22,
+    "domaine/contrat": 1,
+    "période": 1,
+    "durée": 1
+   }
   },
   "arianegroup": {
    "annonces_lues": 0,
@@ -599,20 +941,8 @@
   }
  },
  "erreurs": [
-  "thales liste 'stage technicien': 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
-  "thales liste 'stage ouvrier': 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
-  "thales liste 'stage BTS': 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
-  "thales liste 'stage BUT': 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
-  "thales liste 'stage bac+2': 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
-  "thales liste 'stage 2 mois': 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
-  "thales liste 'stage 3 mois': 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
-  "airbus liste 'SNR 2027': 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
-  "airbus liste 'stage technicien': 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
-  "airbus liste 'stage BTS': 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
-  "airbus liste 'stage BUT': 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
-  "airbus liste 'stage DUT': 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
-  "airbus liste 'stage 3 mois': 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
-  "airbus liste 'stage 2 mois': 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
+  "accueil https://thales.wd3.myworkdayjobs.com/Careers: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/Careers",
+  "accueil https://www.safran-group.com/fr: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr",
   "safran liste 'stage bac+2' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20bac%2B2&page=1",
   "safran liste 'stage technicien' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20technicien&page=1",
   "safran liste 'stage BUT' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20BUT&page=1",
