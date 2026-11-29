@@ -636,6 +636,27 @@
    "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
+   "id": "dassault-filiere-essais-mastics-d-etancheite-aeronautiques-16092-aspx",
+   "titre": "Stage: Méthodologie et développement de la filière essais mastics d'étanchéité aéronautiques",
+   "entreprise": "Dassault Aviation",
+   "ville": "Mérignac (33)",
+   "region": "Nouvelle-Aquitaine",
+   "bm": true,
+   "duree": "4 mois",
+   "debut": "Non précisé",
+   "niveau": "Stage Licence/Ingé1",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-methodologie-et-developpement-de-la-filiere-essais-mastics-d-etancheite-aeronautiques_16092.aspx",
+   "publie": "",
+   "source": "dassault",
+   "statut": "ok",
+   "note": ""
+  },
+  {
    "id": "dassault-mploi-stage-technicien-maintenance-et-energie-f-h-16089-aspx",
    "titre": "Stage technicien maintenance et énergie",
    "entreprise": "Dassault Aviation",
@@ -750,12 +771,13 @@
    "specs": [
     "Structure"
    ],
-   "resume": "Découverte du métier de projeteur sur des pièces de transmission d'hélicoptère, avec de nouvelles méthodes CATIA (cotation MBD).",
    "url": "https://www.safran-group.com/fr/offres/france/bordes/stage-projeteur-fh-189765",
    "publie": "25/11/2026",
    "statut": "ok",
    "note": "Mettez en avant vos bases CATIA.",
-   "source": "safran"
+   "resume": "Découverte du métier de projeteur sur des pièces de transmission d'hélicoptère, avec de nouvelles méthodes CATIA (cotation MBD).",
+   "source": "safran",
+   "ajoute_par": "Claude (mise à jour mensuelle)"
   },
   {
    "id": "ag-essais-degazage-issac",
@@ -771,12 +793,13 @@
     "Structure composite",
     "Transverse"
    ],
-   "resume": "Protéger une installation d'essai sous vide contre les effets du dégazage des matériaux, sur le site d'Issac.",
    "url": "https://www.jobteaser.com/fr/job-offers/32239379-c7dc-489b-bb03-dae5b55020b5-arianegroup-stage-technicienne-technicien-d-essais-protection-d-une-installation-d-essai-au-vide-vis-a-vis-des-effets-du-degazage-des-materiaux",
    "publie": "11/11/2026",
    "statut": "ok",
    "note": "Début possible à partir de mars : proposez mai.",
-   "source": "arianegroup"
+   "resume": "Protéger une installation d'essai sous vide contre les effets du dégazage des matériaux, sur le site d'Issac.",
+   "source": "arianegroup",
+   "ajoute_par": "Claude (mise à jour mensuelle)"
   },
   {
    "id": "ag-sse-candale",
@@ -791,12 +814,13 @@
    "specs": [
     "Transverse"
    ],
-   "resume": "Sécurité et environnement sur le site de Candale, en lien avec la production.",
    "url": "https://www.jobteaser.com/fr/job-offers/e8590520-89e2-4aa0-b228-8f87ac5aa7aa-arianegroup-stage-technicienne-technicien-en-sante-securite-environnement",
    "publie": "18/11/2026",
    "statut": "ok",
    "note": "Début possible à partir de mars : proposez mai.",
-   "source": "arianegroup"
+   "resume": "Sécurité et environnement sur le site de Candale, en lien avec la production.",
+   "source": "arianegroup",
+   "ajoute_par": "Claude (mise à jour mensuelle)"
   },
   {
    "id": "ag-methodes-gestion-prod-haillan",
@@ -811,12 +835,13 @@
    "specs": [
     "Transverse"
    ],
-   "resume": "Méthodes et gestion de production dans les ateliers du site du Haillan.",
    "url": "https://www.jobteaser.com/fr/job-offers/b4e258aa-658f-4cd3-aa72-8498f8740037-arianegroup-stage-technicienne-technicien-methodes-gestion-de-production",
    "publie": "07/11/2026",
    "statut": "ok",
    "note": "Demandez la durée minimale de 4 mois.",
-   "source": "arianegroup"
+   "resume": "Méthodes et gestion de production dans les ateliers du site du Haillan.",
+   "source": "arianegroup",
+   "ajoute_par": "Claude (mise à jour mensuelle)"
   },
   {
    "id": "ag-assistant-prod-haillan",
@@ -831,12 +856,13 @@
    "specs": [
     "Transverse"
    ],
-   "resume": "Démarche d'amélioration continue en production sur le site du Haillan.",
    "url": "https://www.jobteaser.com/fr/job-offers/f1664bf5-a664-488e-afdb-9d619c1ff426-arianegroup-stage-assistante-ingenieure-assistant-ingenieur-de-production-amelioration-continue",
    "publie": "18/11/2026",
    "statut": "ok",
    "note": "Demandez 3 à 4 mois.",
-   "source": "arianegroup"
+   "resume": "Démarche d'amélioration continue en production sur le site du Haillan.",
+   "source": "arianegroup",
+   "ajoute_par": "Claude (mise à jour mensuelle)"
   },
   {
    "id": "safran-sse-saint-benoit",
@@ -851,12 +877,13 @@
    "specs": [
     "Transverse"
    ],
-   "resume": "Découvrir les postes d'un atelier, hiérarchiser les risques et mettre à jour les fiches de sécurité.",
    "url": "https://www.safran-group.com/fr/offres/france/saint-benoit/stage-analyse-risques-sse-postes-travail-atelier-op-fh-191670",
    "publie": "29/11/2026",
    "statut": "ok",
    "note": "Durée déduite du déroulé décrit dans l'annonce.",
-   "source": "safran"
+   "resume": "Découvrir les postes d'un atelier, hiérarchiser les risques et mettre à jour les fiches de sécurité.",
+   "source": "safran",
+   "ajoute_par": "Claude (mise à jour mensuelle)"
   },
   {
    "id": "safran-ados-be-sassenage",
@@ -871,12 +898,13 @@
    "specs": [
     "Structure"
    ],
-   "resume": "Créer une base de données produit (fichiers 3D, nomenclatures, gammes) et la documenter pour l'équipe.",
    "url": "https://www.safran-group.com/fr/offres/france/sassenage/stage-technicien-bureau-etudes-capitalisation-documentation-produit-fh-192429",
    "publie": "13/11/2026",
    "statut": "ok",
    "note": "Outils cités : PLM, SolidWorks.",
-   "source": "safran"
+   "resume": "Créer une base de données produit (fichiers 3D, nomenclatures, gammes) et la documenter pour l'équipe.",
+   "source": "safran",
+   "ajoute_par": "Claude (mise à jour mensuelle)"
   },
   {
    "id": "safran-bdd-moyens-sassenage",
@@ -891,12 +919,13 @@
    "specs": [
     "Transverse"
    ],
-   "resume": "Recenser les moyens de production d'un site et construire la base de données associée.",
    "url": "https://www.safran-group.com/fr/offres/france/sassenage/stage-realisation-base-donnees-recensement-moyens-production-fh-192432",
    "publie": "13/11/2026",
    "statut": "ok",
    "note": "",
-   "source": "safran"
+   "resume": "Recenser les moyens de production d'un site et construire la base de données associée.",
+   "source": "safran",
+   "ajoute_par": "Claude (mise à jour mensuelle)"
   }
  ],
  "stats": {
@@ -919,40 +948,16 @@
     "durée": 1
    }
   },
-  "safran": {
-   "annonces_lues": 0,
-   "retenues": 0,
-   "rejets": {}
-  },
   "dassault": {
-   "annonces_lues": 30,
-   "retenues": 5,
+   "annonces_lues": 32,
+   "retenues": 6,
    "rejets": {
-    "niveau": 22,
+    "niveau": 23,
     "domaine/contrat": 1,
     "période": 1,
     "durée": 1
    }
-  },
-  "arianegroup": {
-   "annonces_lues": 0,
-   "retenues": 0,
-   "rejets": {}
   }
  },
- "erreurs": [
-  "accueil https://thales.wd3.myworkdayjobs.com/Careers: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/Careers",
-  "accueil https://www.safran-group.com/fr: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr",
-  "safran liste 'stage bac+2' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20bac%2B2&page=1",
-  "safran liste 'stage technicien' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20technicien&page=1",
-  "safran liste 'stage BUT' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20BUT&page=1",
-  "safran liste 'stage BTS' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20BTS&page=1",
-  "safran liste 'stage 2 mois' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%202%20mois&page=1",
-  "safran liste 'stage 3 mois' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%203%20mois&page=1",
-  "safran liste 'stage ouvrier' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20ouvrier&page=1",
-  "safran liste 'stage bac+3' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20bac%2B3&page=1",
-  "safran liste 'stage IUT' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20IUT&page=1",
-  "safran liste 'stage licence' p1: 403 Client Error: Forbidden for url: https://www.safran-group.com/fr/offres?search=stage%20licence&page=1",
-  "arianegroup liste p1: 403 Client Error: Forbidden for url: https://www.jobteaser.com/fr/companies/ariane-group/job-offers?page=1"
- ]
+ "erreurs": []
 }
