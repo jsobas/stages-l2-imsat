@@ -1,5 +1,5 @@
 {
- "maj": "29 novembre 2026",
+ "maj": "30 novembre 2026",
  "offres": [
   {
    "id": "thales-aubin-stage-technicien-mthodes-industrielles-f-h-r0345137-1",
@@ -940,24 +940,27 @@
    }
   },
   "airbus": {
-   "annonces_lues": 23,
+   "annonces_lues": 22,
    "retenues": 13,
    "rejets": {
-    "niveau": 5,
+    "niveau": 4,
     "titre écarté": 4,
     "durée": 1
    }
   },
   "dassault": {
-   "annonces_lues": 32,
+   "annonces_lues": 33,
    "retenues": 6,
    "rejets": {
-    "niveau": 23,
+    "niveau": 24,
     "domaine/contrat": 1,
     "période": 1,
     "durée": 1
    }
   }
  },
- "erreurs": []
+ "erreurs": [
+  "accueil https://thales.wd3.myworkdayjobs.com/Careers: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/Careers",
+  "accueil https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus"
+ ]
 }
