@@ -89,7 +89,7 @@ Valeurs possibles pour `specs` : `Avionique`, `Structure`, `Structure composite`
 
 ## Comment le programme choisit les offres
 
-Il lit les sites carrières de **Thales** et **Airbus** (Airbus Atlantic, Airbus Helicopters…), de **Safran**, de **Dassault Aviation**, et la page JobTeaser d'**ArianeGroup**. Il garde une annonce si :
+Il lit les sites carrières de **Thales**, **Airbus** (Airbus Atlantic, Airbus Helicopters…), **Dassault Aviation**, **Daher**, **Sabena technics**, **Liebherr-Aerospace**, **Latécoère** et du **CEA**. **Safran** et **ArianeGroup** bloquent les serveurs GitHub : leurs offres sont relues une fois par mois par Claude et inscrites dans `manual.json`. L'**AIA de Bordeaux** ne publie pas d'offres de stage (candidature spontanée). Il garde une annonce si :
 - c'est un **stage** (ni alternance, ni CDI/CDD) dans un domaine technique (communication, RH, achats, finance, logistique… sont écartés) ;
 - le **niveau** demandé inclut Bac+1 à Bac+3 (BTS, BUT, DUT, licence, 1re année d'école d'ingénieur). Les annonces réservées aux Bac+5 sont écartées ;
 - la **durée** indiquée permet de faire 8 semaines à 4 mois. Les annonces sans durée sont écartées ;

@@ -194,7 +194,7 @@ def start_info(text):
     return lab, "ko"
 
 
-EXCLUDE_DOMAIN = r"communication|ressources humaines|\brh\b|recrut|juriste|droit|fiscal|compta|financ|achat|acheteu|marketing|commercial|controle de gestion|paie|graphi|community|developpeu\w* web|fullstack|full stack|ux|ui designer|evenement|sharepoint|credit|tresor|audit interne|assistant\(?e?\)? administrati|juridique|logistique|supply chain|pricing|business analyst"
+EXCLUDE_DOMAIN = r"communication|ressources humaines|\brh\b|recrut|juriste|droit|fiscal|compta|financ|achat|acheteu|marketing|commercial|controle de gestion|paie|paye|graphi|community|developpeu\w* web|fullstack|full stack|ux|ui designer|evenement|sharepoint|credit|tresor|audit interne|assistant\(?e?\)? administrati|juridique|logistique|supply chain|pricing|business analyst"
 EXCLUDE_CONTRACT = r"alternance|apprenti|\bcdi\b|\bcdd\b|interim|vie\b"
 
 
@@ -711,9 +711,14 @@ def cea():
         if "stage" not in norm(field("Contrat")):
             continue
         dip = field("Diplôme préparé")
+        if dip and not re.search(r"bac ?\+ ?[123]\b|bts|dut|but\b|licence", norm(dip)):
+            rej["niveau"] = rej.get("niveau", 0) + 1
+            continue
         dur = field("Durée du contrat (en mois)")
         dispo = field("Disponibilité du poste")
-        ville = field("Ville")
+        ville = clean(re.sub(r"cedex", "", re.sub(r".*\b\d{2} ?\d{3}\b", "", field("Ville")), flags=re.I))
+        if ville.isupper():
+            ville = ville.title()
         locp = re.findall(r"\n\s*Localisation du poste\s*\n+\s*(France,[^\n]+)", raw)
         loc = locp[0] if locp else ""
         parts = [clean(x) for x in loc.split(",")]
