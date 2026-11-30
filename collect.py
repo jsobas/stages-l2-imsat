@@ -5,8 +5,8 @@ Collecte hebdomadaire des offres de stage pour les L2 IMSAT (université de Bord
 Critères : Bac+1 à Bac+3, durée compatible avec 8 semaines à 4 mois,
 stage faisable entre début mai et fin août, domaine aéronautique / spatial / défense.
 
-Sources : Thales et Airbus (API Workday), Safran (site carrières),
-Dassault Aviation (site carrières), ArianeGroup (page JobTeaser).
+Sources : Thales, Airbus et Daher (API Workday), Safran, Dassault Aviation, Sabena technics,
+Liebherr-Aerospace, Latécoère et CEA (sites carrières), ArianeGroup (page JobTeaser).
 
 Résultat : site/offres.json, lu par site/index.html.
 Les corrections manuelles (offres à ajouter ou à exclure) se font dans manual.json.
@@ -143,7 +143,7 @@ def duration_label(ranges):
     return f(lo) if abs(lo - hi) < 0.5 else f"{f(lo).split()[0]} à {f(hi)}"
 
 
-BAD_LEVEL = r"bac\.? ?\+ ?5|master ?2|\bm2\b|fin d.?etudes|derniere annee d.?ecole d.?ingenieur|5e(?:me)? annee|ingenieur 3|stage de fin d.?etude|pfe"
+BAD_LEVEL = r"bac\.? ?\+ ?5|bac\.? ?\+ ?4|master ?2|\bm2\b|fin d.?etudes|derniere annee d.?ecole d.?ingenieur|5e(?:me)? annee|ingenieur 3|stage de fin d.?etude|pfe"
 GOOD_LEVEL = r"bac\.? ?\+ ?[123]\b|bac\.? ?\+ ?2 ?/ ?\+ ?3|\bbts\d?\b|\bbut\b|\bdut\d?\b|licence|iut|1(?:ere|re|er) annee (?:de |d.)?(?:cycle )?(?:d.)?(?:ecole )?(?:d.)?ingenieur|stage ouvrier|bts2/dut2"
 
 
@@ -244,6 +244,13 @@ REG_ALIASES = {norm(r): r for r in REGIONS} | {
 }
 # Sites connus (ville -> département) pour les lieux donnés sans région (Workday)
 CITY_DEPT = {
+    "le bourget du lac": "73", "bourget-du-lac": "73", "cugnaux": "31", "aucamville": "31", "montauban": "82",
+    "campsas": "82", "dinard": "35", "orly": "94", "nimes": "30", "perpignan": "66", "toussus": "78", "evreux": "27",
+    "le barp": "33", "cesta": "33", "gramat": "46", "chusclan": "30", "marcoule": "30", "bagnols": "30", "grenoble": "38",
+    "saclay": "91", "gif-sur-yvette": "91", "bruyeres": "91", "arpajon": "91", "fontenay-aux-roses": "92",
+    "cadarache": "13", "saint-paul-lez-durance": "13", "monts": "37", "le ripault": "37", "is-sur-tille": "21",
+    "valduc": "21", "figeac": "46", "gimont": "32", "liposthey": "40", "montredon": "31", "autreche": "37",
+    "saint aignan de grandlieu": "44", "saint-aignan": "44",
     "toulouse": "31", "blagnac": "31", "colomiers": "31", "saint-martin": "31", "marseille": "13", "marignane": "13",
     "istres": "13", "aix-en-provence": "13", "nantes": "44", "saint nazaire": "44", "saint-nazaire": "44",
     "montoir": "44", "rochefort": "17", "meaulte": "80", "maulte": "80", "paris": "75", "elancourt": "78",
@@ -266,7 +273,8 @@ def place(city_text, region_text="", dept=""):
     reg = REG_ALIASES.get(norm(region_text).replace("-", " ")) if region_text else None
     nc = norm(city)
     if not dept:
-        m = re.search(r"\b(\d{2})\d{3}\b", city_text) or re.search(r"\b(\d{2}) - ", city_text)
+        m = (re.search(r"\b(\d{2})\d{3}\b", city_text) or re.search(r"\b(\d{2}) - ", city_text)
+             or re.search(r"\((\d{2})\)", city_text))
         if m:
             dept = m.group(1)
     if not dept:
@@ -278,7 +286,7 @@ def place(city_text, region_text="", dept=""):
                 break
     if dept and not reg:
         reg = DEPT2REG.get(dept)
-    city = re.sub(r"\b\d{5}\b|^\d{2} - ", "", city).strip(" ,-")
+    city = re.sub(r"\b\d{5}\b|^\d{2} - |\(\d{2}\)", "", city).strip(" ,-()")
     label = city + (f" ({dept})" if dept and f"({dept})" not in city else "")
     return {"ville": label or "France", "region": reg or "Autre / à préciser",
             "bm": any(b in nc for b in BM)}
@@ -333,7 +341,7 @@ def build(source, entreprise, titre, url, lieu, text, publie="", level_field="")
 
 # --------------------------------------------------------------------------- sources
 
-def workday(source, entreprise, host, tenant, site, queries, public_prefix):
+def workday(source, entreprise, host, tenant, site, queries, public_prefix, facets=None):
     api = f"https://{host}/wday/cxs/{tenant}/{site}"
     warm_up(public_prefix)
     wh = {"Origin": f"https://{host}", "Referer": public_prefix}
@@ -341,7 +349,7 @@ def workday(source, entreprise, host, tenant, site, queries, public_prefix):
     for q in queries:
         for off in range(0, 200, 20):
             try:
-                js = post(api + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q}, headers=wh)
+                js = post(api + "/jobs", {"appliedFacets": facets or {}, "limit": 20, "offset": off, "searchText": q}, headers=wh)
             except Exception as e:
                 ERRORS.append(f"{source} liste '{q}': {e}")
                 break
@@ -533,6 +541,200 @@ def arianegroup():
     return out, rej, len(urls)
 
 
+MOIS_NUM = ["", "janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+
+
+def sabena():
+    """Sabena technics : la liste complète des offres est incluse dans la page /fr/jobs (données Next.js)."""
+    base = "https://www.sabenatechnics.com"
+    html = get(base + "/fr/jobs").text
+    chunks = re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', html)
+    data = "".join(json.loads('"' + c + '"') for c in chunks)
+    out, rej, seen = [], {}, set()
+    for m in re.finditer(r'"activite":"STAGE', data):
+        start = data.rfind('{"id"', 0, m.start())
+        seg = data[start:m.start() + 600]
+
+        def g(name):
+            mm = re.search(r'"' + name + r'":"((?:[^"\\]|\\.)*)"', seg)
+            return html_text(json.loads('"' + mm.group(1) + '"')) if mm else ""
+        jid = g("id")
+        if not jid or jid in seen:
+            continue
+        seen.add(jid)
+        title = g("nomposte")
+        if re.search(r"ing[ée]nieu|engineer", title, re.I):
+            rej["titre écarté"] = rej.get("titre écarté", 0) + 1
+            continue
+        text = "Stage. " + g("memo2") + " " + g("memo3")
+        text = re.sub(r"P[ée]riode\s*:\s*", "Début : ", text)
+        lieu = place(g("liste1"), g("region"))
+        o, why = build("sabena", "Sabena technics", title, f"{base}/fr/jobs/{jid}", lieu, text)
+        if o:
+            out.append(o)
+        else:
+            rej[why] = rej.get(why, 0) + 1
+    return out, rej, len(seen)
+
+
+def liebherr():
+    """Liebherr-Aerospace (Toulouse, Montauban, Cugnaux…) : liste France du site Liebherr, pages HTML."""
+    base = "https://www.liebherr.com"
+    listing = base + "/fr-fr/carri%C3%A8re/offres-demploi-3367358"
+    items = {}
+    for page in range(1, 30):
+        try:
+            html = get(f"{listing}?p={page}").text
+        except Exception as e:
+            ERRORS.append(f"liebherr liste p{page}: {e}")
+            break
+        soup = BeautifulSoup(html, "html.parser")
+        lis = soup.select('li[data-testid="jlp-item"]')
+        new = 0
+        for li in lis:
+            a = li.find("a")
+            if not a:
+                continue
+            u = urljoin(base, a["href"])
+            if u not in items:
+                ps = li.find_all("p")
+                items[u] = (clean(a.get_text()), clean(ps[1].get_text()) if len(ps) > 1 else "")
+                new += 1
+        if not new:
+            break
+    out, rej, vus = [], {}, 0
+    for u, (title, meta) in items.items():
+        if "aerospace" not in norm(meta) or not re.search(r"stag", title, re.I):
+            continue
+        vus += 1
+        if re.search(r"ing[ée]nieu|engineer|fin d.?[ée]tudes", title, re.I) or not domain_ok(title):
+            rej["titre écarté"] = rej.get("titre écarté", 0) + 1
+            continue
+        try:
+            text = html_text(get(u).text)
+        except Exception as e:
+            ERRORS.append(f"liebherr détail {u}: {e}")
+            continue
+        ville = meta.split(",")[0]
+        soc = (re.search(r"(Liebherr-Aerospace [A-Za-zé]+(?: SAS)?)", meta) or [None, "Liebherr-Aerospace"])[1]
+        o, why = build("liebherr", clean(soc.replace(" SAS", "")), title, u, place(ville), text)
+        if o:
+            out.append(o)
+        else:
+            rej[why] = rej.get(why, 0) + 1
+    return out, rej, vus
+
+
+def latecoere():
+    """Latécoère : site carrières SuccessFactors (careers.latecoere.aero)."""
+    base = "https://careers.latecoere.aero"
+    rows = {}
+    for start in range(0, 250, 25):
+        try:
+            html = get(f"{base}/search/?q=&locale=fr_FR&startrow={start}").text
+        except Exception as e:
+            ERRORS.append(f"latecoere liste {start}: {e}")
+            break
+        soup = BeautifulSoup(html, "html.parser")
+        trs = soup.select("tr.data-row")
+        new = 0
+        for tr in trs:
+            a = tr.select_one("a.jobTitle-link")
+            if not a:
+                continue
+            u = urljoin(base, a["href"])
+            if u not in rows:
+                loc = tr.select_one("span.jobLocation")
+                rows[u] = (clean(a.get_text()), clean(loc.get_text()) if loc else "", clean(tr.get_text(" ")))
+                new += 1
+        if not new or len(trs) < 25:
+            break
+    out, rej, vus = [], {}, 0
+    for u, (title, loc, rowtext) in rows.items():
+        if not re.search(r"stag", norm(title + " " + rowtext)):
+            continue
+        vus += 1
+        if not loc.endswith("France"):
+            continue
+        try:
+            text = html_text(get(u).text)
+        except Exception as e:
+            ERRORS.append(f"latecoere détail {u}: {e}")
+            continue
+        ville = re.sub(r"Head Office|, France$", "", loc).strip(" ,-")
+        o, why = build("latecoere", "Latécoère", title, u, place(ville), text)
+        if o:
+            out.append(o)
+        else:
+            rej[why] = rej.get(why, 0) + 1
+    return out, rej, vus
+
+
+def cea():
+    """CEA : site carrières talent-soft. Beaucoup de stages Bac+5 : on n'ouvre que les annonces au titre compatible."""
+    base = "https://www.emploi.cea.fr"
+    urls = {}
+    for page in range(1, 60):
+        try:
+            html = get(f"{base}/offre-de-emploi/liste-offres.aspx?facet_Contract=579&lcid=1036&page={page}").text
+        except Exception as e:
+            ERRORS.append(f"cea liste p{page}: {e}")
+            break
+        soup = BeautifulSoup(html, "html.parser")
+        new = 0
+        for a in soup.select('a[href*="/offre-de-emploi/emploi-"]'):
+            u = urljoin(base, a["href"])
+            if u not in urls:
+                urls[u] = clean(a.get_text())
+                new += 1
+        if not new:
+            break
+    bad_title = r"bac\s*\+\s*[45]|\bm[12]\b|fin d.?[ée]tudes|master|ing[ée]nieu|internship|\b[56] mois|5-6 mois|phd|th[èe]se|post-?doc"
+    out, rej = [], {}
+    for u, title in urls.items():
+        if re.search(bad_title, title, re.I) or not domain_ok(title):
+            rej["titre écarté"] = rej.get("titre écarté", 0) + 1
+            continue
+        try:
+            html = get(u).text
+        except Exception as e:
+            ERRORS.append(f"cea détail {u}: {e}")
+            continue
+        soup = BeautifulSoup(html, "html.parser")
+        raw = re.sub(r"[ \t\xa0]+", " ", soup.get_text("\n"))
+        k = raw.find("Informations générales")
+        raw = raw[k:] if k >= 0 else raw
+
+        def field(name):
+            m = re.search(r"\n\s*" + re.escape(name) + r"\s*\n+\s*(.+)", raw)
+            return clean(re.sub(r"Demandeur\s*$", "", m.group(1))) if m else ""
+        if "stage" not in norm(field("Contrat")):
+            continue
+        dip = field("Diplôme préparé")
+        dur = field("Durée du contrat (en mois)")
+        dispo = field("Disponibilité du poste")
+        ville = field("Ville")
+        locp = re.findall(r"\n\s*Localisation du poste\s*\n+\s*(France,[^\n]+)", raw)
+        loc = locp[0] if locp else ""
+        parts = [clean(x) for x in loc.split(",")]
+        dept = (re.search(r"\((\d{2}|2[AB])\)", loc) or [None, ""])[1]
+        lieu = place(ville or (parts[-1] if parts else "France"), parts[1] if len(parts) > 2 else "", dept)
+        debut = ""
+        m = re.match(r"(\d{2})/(\d{2})/(\d{4})", dispo)
+        if m:
+            debut = f"Début : {MOIS_NUM[int(m.group(2))]} {m.group(3)} (ajustable). "
+        dtxt = f"Durée du stage : {dur}{'' if 'mois' in dur else ' mois'}. " if re.match(r"\d", dur) else ""
+        text = dtxt + debut + f"Diplôme préparé : {dip}. " + clean(raw)
+        o, why = build("cea", "CEA", field("Intitulé de l'offre") or title, u, lieu, text, level_field=dip)
+        if o:
+            if dip:
+                o["niveau"] = re.sub(r"\s*-\s*", " – ", dip, count=1)
+            out.append(o)
+        else:
+            rej[why] = rej.get(why, 0) + 1
+    return out, rej, len(urls)
+
+
 # --------------------------------------------------------------------------- assemblage
 
 def main():
@@ -544,9 +746,16 @@ def main():
         "airbus": lambda: workday("airbus", "Airbus", "ag.wd3.myworkdayjobs.com", "ag", "Airbus",
                                   ["SNR", "stage technicien", "stage BTS BUT DUT"],
                                   "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus"),
+        "daher": lambda: workday("daher", "Daher", "wd3.myworkdaysite.com", "daher", "Daher", [""],
+                                 "https://wd3.myworkdaysite.com/fr-FR/recruiting/daher/Daher",
+                                 facets={"jobPostingEmployeeContractType": ["e90caf01e20a01d9a18614770201b106"]}),
         "safran": safran,
         "dassault": dassault,
         "arianegroup": arianegroup,
+        "sabena": sabena,
+        "liebherr": liebherr,
+        "latecoere": latecoere,
+        "cea": cea,
     }
     only = sys.argv[1:]
     manual = json.loads(MANUAL.read_text(encoding="utf-8")) if MANUAL.exists() else {}
