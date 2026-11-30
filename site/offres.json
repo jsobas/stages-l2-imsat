@@ -389,26 +389,6 @@
    "note": "Demandez une durée de 4 mois au plus."
   },
   {
-   "id": "thales-modlisation-vhicules-pour-tude-de-vulnrabilit-f-h-r0345157-1",
-   "titre": "STAGE - Conception mécanique modélisation véhicules pour étude de vulnérabilité",
-   "entreprise": "Thales",
-   "ville": "La Ferté-Saint-Aubin (45)",
-   "region": "Centre-Val de Loire",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Non précisé",
-   "niveau": "Non précisé",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---Conception-mcanique-modlisation-vhicules-pour-tude-de-vulnrabilit--F-H-_R0345157-1",
-   "publie": "29/10/2026",
-   "source": "thales",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Niveau non précisé dans l'annonce."
-  },
-  {
    "id": "airbus-area-snr-2027-maintenance-industrielle-all-gender-jr10434233",
    "titre": "SNR 2027 - Maintenance Industrielle (ALL GENDER)",
    "entreprise": "Airbus Atlantic",
@@ -759,6 +739,420 @@
    "note": ""
   },
   {
+   "id": "sabena-https-www-sabenatechnics-com-fr-jobs-7905296101",
+   "titre": "Electromécanicien/Technicien de maintenance",
+   "entreprise": "Sabena technics",
+   "ville": "Dinard (35)",
+   "region": "Bretagne",
+   "bm": false,
+   "duree": "8 semaines",
+   "debut": "Mai",
+   "niveau": "Bac+2",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.sabenatechnics.com/fr/jobs/7905296101",
+   "publie": "",
+   "source": "sabena",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85553-fr-3714342",
+   "titre": "STAGE - Assistant(e) paye",
+   "entreprise": "Liebherr-Aerospace Toulouse",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Mars 2027 (ajustable)",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Transverse"
+   ],
+   "resume": "",
+   "url": "https://www.liebherr.com/fr-fr/j/carrière/offres-demploi/85553-fr-3714342",
+   "publie": "",
+   "source": "liebherr",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85297-fr-3714342",
+   "titre": "STAGE - Spécification, modélisation et tests de fonctionnalités embarquées",
+   "entreprise": "Liebherr-Aerospace Toulouse",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Fevrier (ajustable)",
+   "niveau": "Bac+2",
+   "specs": [
+    "Systèmes embarqués"
+   ],
+   "resume": "",
+   "url": "https://www.liebherr.com/fr-fr/j/carrière/offres-demploi/85297-fr-3714342",
+   "publie": "",
+   "source": "liebherr",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
+  },
+  {
+   "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85296-fr-3714342",
+   "titre": "STAGE - Software In the Loop » (SIL)",
+   "entreprise": "Liebherr-Aerospace Toulouse",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Fevrier (ajustable)",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique",
+    "Systèmes embarqués"
+   ],
+   "resume": "",
+   "url": "https://www.liebherr.com/fr-fr/j/carrière/offres-demploi/85296-fr-3714342",
+   "publie": "",
+   "source": "liebherr",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
+  },
+  {
+   "id": "cea-i-emploi-stage-but-reflecteur-solaire-10-suns-h-f-42767-aspx",
+   "titre": "Stage BUT - Réflecteur solaire 10 suns",
+   "entreprise": "CEA",
+   "ville": "Le Bourget du Lac (73)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Avril 2027 (ajustable)",
+   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but-reflecteur-solaire-10-suns-h-f_42767.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-ploi-emploi-stage-but-traitements-des-donnees-h-f-42070-aspx",
+   "titre": "STAGE - BUT - Traitements des données",
+   "entreprise": "CEA",
+   "ville": "Le Bourget du Lac (73)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Fevrier 2027 (ajustable)",
+   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but-traitements-des-donnees-h-f_42070.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-oi-emploi-stage-technicien-en-experimentation-h-f-42627-aspx",
+   "titre": "Stage - Technicien en expérimentation",
+   "entreprise": "CEA",
+   "ville": "Chusclan (30)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Fevrier 2027 (ajustable)",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-technicien-en-experimentation-h-f_42627.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-etup-hold-en-conditions-cryogeniques-grenoble-h-f-42684-aspx",
+   "titre": "Stage Caractérisation CMOS de fenêtre Setup - Hold en conditions Cryogéniques-Grenoble",
+   "entreprise": "CEA",
+   "ville": "Grenoble (38)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "3 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+5 – Diplôme École d'ingénieurs",
+   "specs": [
+    "Avionique",
+    "Systèmes embarqués",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-caracterisation-cmos-de-fenetre-setup-hold-en-conditions-cryogeniques-grenoble-h-f_42684.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "ok",
+   "note": "Demandez une durée de 4 mois au plus."
+  },
+  {
+   "id": "cea-stage-but3eme-annee-pilotage-monitoring-iiot-h-f-41924-aspx",
+   "titre": "Stage - BUT3ème année - Pilotage & Monitoring IIoT",
+   "entreprise": "CEA",
+   "ville": "LE BOURGET DU LAC (73)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Mars 2027 (ajustable)",
+   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but3eme-annee-pilotage-monitoring-iiot-h-f_41924.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-ion-formelle-et-domaines-differentiels-saclay-h-f-41447-aspx",
+   "titre": "Stage IA de confiance - Vérification formelle et domaines différentiels-Saclay",
+   "entreprise": "CEA",
+   "ville": "Saclay (91)",
+   "region": "Île-de-France",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Fevrier 2027 (ajustable)",
+   "niveau": "Bac+4 – Master 1",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-ia-de-confiance-verification-formelle-et-domaines-differentiels-saclay-h-f_41447.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-e-emploi-emploi-stage-but-passivation-du-niox-h-f-42265-aspx",
+   "titre": "Stage - BUT- Passivation du NiOx",
+   "entreprise": "CEA",
+   "ville": "LE BOURGET DU LAC (73)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Fevrier 2027 (ajustable)",
+   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but-passivation-du-niox-h-f_42265.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-emploi-stage-but-conception-d-interfaces-bdd-h-f-42547-aspx",
+   "titre": "Stage - BUT- Conception d'interfaces BDD",
+   "entreprise": "CEA",
+   "ville": "LE BOURGET DU LAC (73)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Fevrier 2027 (ajustable)",
+   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but-conception-d-interfaces-bdd-h-f_42547.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-e-d-erosion-chimique-d-echantillons-en-silice-h-f-42525-aspx",
+   "titre": "Bac + 2 - Optimisation d'un procédé d'érosion chimique d'échantillons en silice",
+   "entreprise": "CEA",
+   "ville": "15 avenue des Sablières 33 116 Le Barp Cedex (33)",
+   "region": "Nouvelle-Aquitaine",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Avril 2027 (ajustable)",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-bac-2-optimisation-d-un-procede-d-erosion-chimique-d-echantillons-en-silice-h-f_42525.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-ydes-pour-les-memoires-de-nouvelle-generation-h-f-42175-aspx",
+   "titre": "Ingénierie des semi-conducteurs oxydes pour les mémoires de nouvelle génération",
+   "entreprise": "CEA",
+   "ville": "Grenoble (38)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Avril 2027 (ajustable)",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-ingenierie-des-semi-conducteurs-oxydes-pour-les-memoires-de-nouvelle-generation-h-f_42175.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
+  },
+  {
+   "id": "cea-re-des-equipements-d-inspection-par-rx-saclay-h-f-42057-aspx",
+   "titre": "Stage - Pilotage modulaire des équipements d'inspection par RX-Saclay",
+   "entreprise": "CEA",
+   "ville": "Gif-sur-Yvette/Saclay (91)",
+   "region": "Île-de-France",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Avril 2027 (ajustable)",
+   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "specs": [
+    "Avionique",
+    "Systèmes embarqués",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-pilotage-modulaire-des-equipements-d-inspection-par-rx-saclay-h-f-_42057.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-t-optimisation-d-outils-de-micro-manipulation-h-f-41582-aspx",
+   "titre": "Stage - Bac+2/+3 - Développement et optimisation d'outils de micro-manipulation",
+   "entreprise": "CEA",
+   "ville": "Salives (21)",
+   "region": "Bourgogne-Franche-Comté",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-bac-2-3-developpement-et-optimisation-d-outils-de-micro-manipulation-h-f_41582.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "ok",
+   "note": "Demandez une durée de 4 mois au plus."
+  },
+  {
+   "id": "cea-de-stockage-du-parc-de-materiel-metrologique-h-f-41881-aspx",
+   "titre": "Stage - Bac+1/+2 - Optimisation des espaces de stockage du parc de matériel métrologique",
+   "entreprise": "CEA",
+   "ville": "GRAMAT (46)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "2 à 3 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+1 / Bac+2",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-bac-1-2-optimisation-des-espaces-de-stockage-du-parc-de-materiel-metrologique-h-f_41881.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "ok",
+   "note": ""
+  },
+  {
+   "id": "cea-pour-le-stockage-des-isotopes-de-l-hydrogene-h-f-41653-aspx",
+   "titre": "Stage - Bac+2/+3 - Etudes d’hydrures métalliques pour le stockage des isotopes de l'hydrogène",
+   "entreprise": "CEA",
+   "ville": "Salives (21)",
+   "region": "Bourgogne-Franche-Comté",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-bac-2-3-etudes-d-hydrures-metalliques-pour-le-stockage-des-isotopes-de-l-hydrogene-h-f_41653.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "ok",
+   "note": "Demandez une durée de 4 mois au plus."
+  },
+  {
+   "id": "cea-lineaires-pour-les-rnn-et-transformers-saclay-h-f-41450-aspx",
+   "titre": "Stage IA de confiance - Abstraction bilinéaires pour les RNN et Transformers -Saclay",
+   "entreprise": "CEA",
+   "ville": "Saclay (91)",
+   "region": "Île-de-France",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Fevrier 2027 (ajustable)",
+   "niveau": "Bac+4 – Master 1",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-ia-de-confiance-abstraction-bilineaires-pour-les-rnn-et-transformers-saclay-h-f_41450.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-rection-de-chantier-en-projet-de-construction-h-f-41605-aspx",
+   "titre": "Stage - Bac+3 - Assistant Direction de Chantier en projet de construction",
+   "entreprise": "CEA",
+   "ville": "IS SUR TILLE (21)",
+   "region": "Bourgogne-Franche-Comté",
+   "bm": false,
+   "duree": "2 à 3 mois",
+   "debut": "Non précisé",
+   "niveau": "Bac+3",
+   "specs": [
+    "Avionique",
+    "Systèmes embarqués",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-bac-3-assistant-direction-de-chantier-en-projet-de-construction-h-f_41605.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "ok",
+   "note": ""
+  },
+  {
    "id": "safran-projeteur-bordes",
    "titre": "Stage projeteur au bureau d'études",
    "entreprise": "Safran Helicopter Engines",
@@ -931,11 +1325,11 @@
  "stats": {
   "thales": {
    "annonces_lues": 92,
-   "retenues": 22,
+   "retenues": 21,
    "rejets": {
     "durée inconnue": 4,
     "titre écarté": 39,
-    "niveau": 18,
+    "niveau": 19,
     "durée": 8
    }
   },
@@ -948,6 +1342,15 @@
     "durée": 1
    }
   },
+  "daher": {
+   "annonces_lues": 10,
+   "retenues": 0,
+   "rejets": {
+    "titre écarté": 8,
+    "durée": 1,
+    "contrat": 1
+   }
+  },
   "dassault": {
    "annonces_lues": 33,
    "retenues": 6,
@@ -957,10 +1360,45 @@
     "période": 1,
     "durée": 1
    }
+  },
+  "sabena": {
+   "annonces_lues": 9,
+   "retenues": 1,
+   "rejets": {
+    "durée": 2,
+    "titre écarté": 4,
+    "période": 1,
+    "durée inconnue": 1
+   }
+  },
+  "liebherr": {
+   "annonces_lues": 19,
+   "retenues": 3,
+   "rejets": {
+    "niveau": 8,
+    "durée inconnue": 4,
+    "durée": 1,
+    "titre écarté": 3
+   }
+  },
+  "latecoere": {
+   "annonces_lues": 0,
+   "retenues": 0,
+   "rejets": {}
+  },
+  "cea": {
+   "annonces_lues": 356,
+   "retenues": 16,
+   "rejets": {
+    "niveau": 79,
+    "titre écarté": 232,
+    "durée": 22,
+    "pas un stage": 2,
+    "période": 1
+   }
   }
  },
  "erreurs": [
-  "accueil https://thales.wd3.myworkdayjobs.com/Careers: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/Careers",
-  "accueil https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus"
+  "accueil https://thales.wd3.myworkdayjobs.com/Careers: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/Careers"
  ]
 }
