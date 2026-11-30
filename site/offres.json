@@ -759,26 +759,6 @@
    "note": ""
   },
   {
-   "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85553-fr-3714342",
-   "titre": "STAGE - Assistant(e) paye",
-   "entreprise": "Liebherr-Aerospace Toulouse",
-   "ville": "Toulouse (31)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Mars 2027 (ajustable)",
-   "niveau": "Bac+2 / Bac+3",
-   "specs": [
-    "Transverse"
-   ],
-   "resume": "",
-   "url": "https://www.liebherr.com/fr-fr/j/carrière/offres-demploi/85553-fr-3714342",
-   "publie": "",
-   "source": "liebherr",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
    "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85297-fr-3714342",
    "titre": "STAGE - Spécification, modélisation et tests de fonctionnalités embarquées",
    "entreprise": "Liebherr-Aerospace Toulouse",
@@ -880,32 +860,10 @@
    "note": "Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
-   "id": "cea-etup-hold-en-conditions-cryogeniques-grenoble-h-f-42684-aspx",
-   "titre": "Stage Caractérisation CMOS de fenêtre Setup - Hold en conditions Cryogéniques-Grenoble",
-   "entreprise": "CEA",
-   "ville": "Grenoble (38)",
-   "region": "Auvergne-Rhône-Alpes",
-   "bm": false,
-   "duree": "3 à 6 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+5 – Diplôme École d'ingénieurs",
-   "specs": [
-    "Avionique",
-    "Systèmes embarqués",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-caracterisation-cmos-de-fenetre-setup-hold-en-conditions-cryogeniques-grenoble-h-f_42684.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "ok",
-   "note": "Demandez une durée de 4 mois au plus."
-  },
-  {
    "id": "cea-stage-but3eme-annee-pilotage-monitoring-iiot-h-f-41924-aspx",
    "titre": "Stage - BUT3ème année - Pilotage & Monitoring IIoT",
    "entreprise": "CEA",
-   "ville": "LE BOURGET DU LAC (73)",
+   "ville": "Le Bourget Du Lac (73)",
    "region": "Auvergne-Rhône-Alpes",
    "bm": false,
    "duree": "3 mois",
@@ -923,33 +881,13 @@
    "note": "Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
-   "id": "cea-ion-formelle-et-domaines-differentiels-saclay-h-f-41447-aspx",
-   "titre": "Stage IA de confiance - Vérification formelle et domaines différentiels-Saclay",
-   "entreprise": "CEA",
-   "ville": "Saclay (91)",
-   "region": "Île-de-France",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Fevrier 2027 (ajustable)",
-   "niveau": "Bac+4 – Master 1",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-ia-de-confiance-verification-formelle-et-domaines-differentiels-saclay-h-f_41447.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
    "id": "cea-e-emploi-emploi-stage-but-passivation-du-niox-h-f-42265-aspx",
    "titre": "Stage - BUT- Passivation du NiOx",
    "entreprise": "CEA",
-   "ville": "LE BOURGET DU LAC (73)",
+   "ville": "Le Bourget Du Lac (73)",
    "region": "Auvergne-Rhône-Alpes",
    "bm": false,
-   "duree": "3 mois",
+   "duree": "2 à 6 mois",
    "debut": "Fevrier 2027 (ajustable)",
    "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
    "specs": [
@@ -961,13 +899,13 @@
    "publie": "",
    "source": "cea",
    "statut": "verifier",
-   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
    "id": "cea-emploi-stage-but-conception-d-interfaces-bdd-h-f-42547-aspx",
    "titre": "Stage - BUT- Conception d'interfaces BDD",
    "entreprise": "CEA",
-   "ville": "LE BOURGET DU LAC (73)",
+   "ville": "Le Bourget Du Lac (73)",
    "region": "Auvergne-Rhône-Alpes",
    "bm": false,
    "duree": "3 mois",
@@ -988,12 +926,12 @@
    "id": "cea-e-d-erosion-chimique-d-echantillons-en-silice-h-f-42525-aspx",
    "titre": "Bac + 2 - Optimisation d'un procédé d'érosion chimique d'échantillons en silice",
    "entreprise": "CEA",
-   "ville": "15 avenue des Sablières 33 116 Le Barp Cedex (33)",
+   "ville": "Le Barp (33)",
    "region": "Nouvelle-Aquitaine",
    "bm": false,
    "duree": "3 mois",
    "debut": "Avril 2027 (ajustable)",
-   "niveau": "Bac+2 / Bac+3",
+   "niveau": "Bac+2",
    "specs": [
     "Structure"
    ],
@@ -1013,7 +951,7 @@
    "bm": false,
    "duree": "4 à 6 mois",
    "debut": "Avril 2027 (ajustable)",
-   "niveau": "Bac+2",
+   "niveau": "Bac+2 / Bac+3",
    "specs": [
     "Avionique",
     "Structure"
@@ -1023,7 +961,7 @@
    "publie": "",
    "source": "cea",
    "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
    "id": "cea-re-des-equipements-d-inspection-par-rx-saclay-h-f-42057-aspx",
@@ -1072,7 +1010,7 @@
    "id": "cea-de-stockage-du-parc-de-materiel-metrologique-h-f-41881-aspx",
    "titre": "Stage - Bac+1/+2 - Optimisation des espaces de stockage du parc de matériel métrologique",
    "entreprise": "CEA",
-   "ville": "GRAMAT (46)",
+   "ville": "Gramat (46)",
    "region": "Occitanie",
    "bm": false,
    "duree": "2 à 3 mois",
@@ -1111,30 +1049,10 @@
    "note": "Demandez une durée de 4 mois au plus."
   },
   {
-   "id": "cea-lineaires-pour-les-rnn-et-transformers-saclay-h-f-41450-aspx",
-   "titre": "Stage IA de confiance - Abstraction bilinéaires pour les RNN et Transformers -Saclay",
-   "entreprise": "CEA",
-   "ville": "Saclay (91)",
-   "region": "Île-de-France",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Fevrier 2027 (ajustable)",
-   "niveau": "Bac+4 – Master 1",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-ia-de-confiance-abstraction-bilineaires-pour-les-rnn-et-transformers-saclay-h-f_41450.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
    "id": "cea-rection-de-chantier-en-projet-de-construction-h-f-41605-aspx",
    "titre": "Stage - Bac+3 - Assistant Direction de Chantier en projet de construction",
    "entreprise": "CEA",
-   "ville": "IS SUR TILLE (21)",
+   "ville": "Is Sur Tille (21)",
    "region": "Bourgogne-Franche-Comté",
    "bm": false,
    "duree": "2 à 3 mois",
@@ -1373,12 +1291,12 @@
   },
   "liebherr": {
    "annonces_lues": 19,
-   "retenues": 3,
+   "retenues": 2,
    "rejets": {
     "niveau": 8,
     "durée inconnue": 4,
-    "durée": 1,
-    "titre écarté": 3
+    "titre écarté": 4,
+    "durée": 1
    }
   },
   "latecoere": {
@@ -1388,12 +1306,12 @@
   },
   "cea": {
    "annonces_lues": 356,
-   "retenues": 16,
+   "retenues": 13,
    "rejets": {
-    "niveau": 79,
+    "niveau": 100,
     "titre écarté": 232,
-    "durée": 22,
-    "pas un stage": 2,
+    "durée": 5,
+    "pas un stage": 1,
     "période": 1
    }
   }
