@@ -1,5 +1,5 @@
 {
- "maj": "30 novembre 2026",
+ "maj": "7 décembre 2026",
  "offres": [
   {
    "id": "thales-aubin-stage-technicien-mthodes-industrielles-f-h-r0345137-1",
@@ -58,26 +58,6 @@
    "resume": "",
    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Chatellerault/STAGE---Ingnieur-Support-Industriel---F-H_R0345430-1",
    "publie": "26/11/2026",
-   "source": "thales",
-   "statut": "ok",
-   "note": ""
-  },
-  {
-   "id": "thales-ob-toulouse-stage-technicien-atelier-mcanique-f-h-r0343635-1",
-   "titre": "STAGE - Technicien atelier mécanique",
-   "entreprise": "Thales",
-   "ville": "Toulouse (31)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 / Bac+3",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Toulouse/STAGE---Technicien-atelier-mcanique--F-H_R0343635-1",
-   "publie": "28/10/2026",
    "source": "thales",
    "statut": "ok",
    "note": ""
@@ -389,6 +369,26 @@
    "note": "Demandez une durée de 4 mois au plus."
   },
   {
+   "id": "airbus-r-2027-stage-technicien-de-maintenance-all-gender-jr10460744",
+   "titre": "SNR 2027 - Stage technicien de maintenance (ALL GENDER)",
+   "entreprise": "Airbus Atlantic",
+   "ville": "Montoir de Bretagne (44)",
+   "region": "Pays de la Loire",
+   "bm": false,
+   "duree": "2 mois",
+   "debut": "Janvier 2027 (ajustable)",
+   "niveau": "Bac+2",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Montoir-de-Bretagne/SNR-2027---Stage-technicien-de-maintenance--ALL-GENDER-_JR10460744",
+   "publie": "30/11/2026",
+   "source": "airbus",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
    "id": "airbus-area-snr-2027-maintenance-industrielle-all-gender-jr10434233",
    "titre": "SNR 2027 - Maintenance Industrielle (ALL GENDER)",
    "entreprise": "Airbus Atlantic",
@@ -409,29 +409,6 @@
    "source": "airbus",
    "statut": "verifier",
    "note": "Demandez une durée d'au moins 8 semaines. Niveau non précisé dans l'annonce."
-  },
-  {
-   "id": "airbus-a-snr-2027-technicien-de-maintenance-all-gender-jr10430313-1",
-   "titre": "SNR 2027 - Technicien de maintenance (ALL GENDER)",
-   "entreprise": "Airbus Atlantic",
-   "ville": "Nantes (44)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "4 à 8 semaines",
-   "debut": "Janvier 2027 (ajustable)",
-   "niveau": "Non précisé",
-   "specs": [
-    "Avionique",
-    "Systèmes embarqués",
-    "Structure composite",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Nantes-Area/SNR-2027---Technicien-de-maintenance--ALL-GENDER-_JR10430313-1",
-   "publie": "05/11/2026",
-   "source": "airbus",
-   "statut": "verifier",
-   "note": "Demandez une durée d'au moins 8 semaines. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
   },
   {
    "id": "airbus-e-gestion-interne-lyce-airbus-atlantic-all-gender-jr10447502",
@@ -473,26 +450,6 @@
    "source": "airbus",
    "statut": "ok",
    "note": "Demandez une durée d'au moins 8 semaines."
-  },
-  {
-   "id": "airbus-e-2027-animateur-qualit-structure-a350-all-gender-jr10446994",
-   "titre": "STAGE 2027 - Animateur Qualité - Structure A350 (ALL GENDER)",
-   "entreprise": "Airbus Atlantic",
-   "ville": "Saint Nazaire (44)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Janvier 2027 (ajustable)",
-   "niveau": "Bac+2",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Saint-Nazaire-Area/STAGE-2027---Animateur-Qualit---Structure-A350--ALL-GENDER-_JR10446994",
-   "publie": "26/11/2026",
-   "source": "airbus",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
    "id": "airbus-2027-ingnieur-en-amlioration-continue-all-gender-jr10438609",
@@ -595,27 +552,6 @@
    "note": "Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
-   "id": "airbus-nt-de-ressource-des-quipes-conceptions-essais-f-h-jr10445599",
-   "titre": "STAGE 2027 - Développement d'un Chatbot de management de Ressource des équipes Conceptions Essais (f/h)",
-   "entreprise": "Airbus Operations",
-   "ville": "Toulouse (31)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Janvier 2027 (ajustable)",
-   "niveau": "Bac+2",
-   "specs": [
-    "Avionique",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Toulouse-Area/STAGE-2027---Dveloppement-d-un-Chatbot-de-management-de-Ressource-des-quipes-Conceptions-Essais--f-h-_JR10445599",
-   "publie": "14/10/2026",
-   "source": "airbus",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
    "id": "dassault-filiere-essais-mastics-d-etancheite-aeronautiques-16092-aspx",
    "titre": "Stage: Méthodologie et développement de la filière essais mastics d'étanchéité aéronautiques",
    "entreprise": "Dassault Aviation",
@@ -652,26 +588,6 @@
    ],
    "resume": "",
    "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-technicien-maintenance-et-energie-f-h_16089.aspx",
-   "publie": "",
-   "source": "dassault",
-   "statut": "ok",
-   "note": ""
-  },
-  {
-   "id": "dassault-optimisation-de-fiches-de-controle-reception-f-h-15929-aspx",
-   "titre": "Stage Création et optimisation de fiches de contrôle réception",
-   "entreprise": "Dassault Aviation",
-   "ville": "Poitiers (86)",
-   "region": "Nouvelle-Aquitaine",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Non précisé",
-   "niveau": "Stage BTS2/DUT2",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-creation-et-optimisation-de-fiches-de-controle-reception-f-h_15929.aspx",
    "publie": "",
    "source": "dassault",
    "statut": "ok",
@@ -719,26 +635,6 @@
    "note": ""
   },
   {
-   "id": "dassault-ation-maitrise-des-outils-coupants-en-atelier-f-h-15848-aspx",
-   "titre": "Stage Bureau d'industrialisation - Maitrise des outils coupants en atelier",
-   "entreprise": "Dassault Aviation",
-   "ville": "Poitiers (86)",
-   "region": "Nouvelle-Aquitaine",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Non précisé",
-   "niveau": "Stage BTS2/DUT2",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://dassault-aviation-cand.talent-soft.com/offre-de-emploi/emploi-stage-bureau-d-industrialisation-maitrise-des-outils-coupants-en-atelier-f-h_15848.aspx",
-   "publie": "",
-   "source": "dassault",
-   "statut": "ok",
-   "note": ""
-  },
-  {
    "id": "sabena-https-www-sabenatechnics-com-fr-jobs-7905296101",
    "titre": "Electromécanicien/Technicien de maintenance",
    "entreprise": "Sabena technics",
@@ -757,6 +653,27 @@
    "source": "sabena",
    "statut": "ok",
    "note": ""
+  },
+  {
+   "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85296-fr-3714342",
+   "titre": "STAGE - Software In the Loop » (SIL)",
+   "entreprise": "Liebherr-Aerospace Toulouse",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Fevrier (ajustable)",
+   "niveau": "Bac+2",
+   "specs": [
+    "Avionique",
+    "Systèmes embarqués"
+   ],
+   "resume": "",
+   "url": "https://www.liebherr.com/fr-fr/j/carrière/offres-demploi/85296-fr-3714342",
+   "publie": "",
+   "source": "liebherr",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
   },
   {
    "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85297-fr-3714342",
@@ -779,25 +696,45 @@
    "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
   },
   {
-   "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85296-fr-3714342",
-   "titre": "STAGE - Software In the Loop » (SIL)",
-   "entreprise": "Liebherr-Aerospace Toulouse",
-   "ville": "Toulouse (31)",
+   "id": "cea-oi-emploi-stage-technicien-en-experimentation-h-f-42627-aspx",
+   "titre": "Stage - Technicien en expérimentation",
+   "entreprise": "CEA",
+   "ville": "Chusclan (30)",
    "region": "Occitanie",
    "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Fevrier (ajustable)",
-   "niveau": "Bac+2",
+   "duree": "3 mois",
+   "debut": "Fevrier 2027 (ajustable)",
+   "niveau": "Bac+2 / Bac+3",
    "specs": [
-    "Avionique",
-    "Systèmes embarqués"
+    "Structure"
    ],
    "resume": "",
-   "url": "https://www.liebherr.com/fr-fr/j/carrière/offres-demploi/85296-fr-3714342",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-technicien-en-experimentation-h-f_42627.aspx",
    "publie": "",
-   "source": "liebherr",
+   "source": "cea",
    "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-e-emploi-emploi-stage-but-passivation-du-niox-h-f-42265-aspx",
+   "titre": "Stage - BUT- Passivation du NiOx",
+   "entreprise": "CEA",
+   "ville": "Le Bourget Du Lac (73)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Fevrier 2027 (ajustable)",
+   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but-passivation-du-niox-h-f_42265.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
    "id": "cea-i-emploi-stage-but-reflecteur-solaire-10-suns-h-f-42767-aspx",
@@ -840,26 +777,6 @@
    "note": "Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
-   "id": "cea-oi-emploi-stage-technicien-en-experimentation-h-f-42627-aspx",
-   "titre": "Stage - Technicien en expérimentation",
-   "entreprise": "CEA",
-   "ville": "Chusclan (30)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Fevrier 2027 (ajustable)",
-   "niveau": "Bac+2 / Bac+3",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-technicien-en-experimentation-h-f_42627.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
    "id": "cea-stage-but3eme-annee-pilotage-monitoring-iiot-h-f-41924-aspx",
    "titre": "Stage - BUT3ème année - Pilotage & Monitoring IIoT",
    "entreprise": "CEA",
@@ -879,27 +796,6 @@
    "source": "cea",
    "statut": "verifier",
    "note": "Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
-   "id": "cea-e-emploi-emploi-stage-but-passivation-du-niox-h-f-42265-aspx",
-   "titre": "Stage - BUT- Passivation du NiOx",
-   "entreprise": "CEA",
-   "ville": "Le Bourget Du Lac (73)",
-   "region": "Auvergne-Rhône-Alpes",
-   "bm": false,
-   "duree": "2 à 6 mois",
-   "debut": "Fevrier 2027 (ajustable)",
-   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
-   "specs": [
-    "Avionique",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but-passivation-du-niox-h-f_42265.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
    "id": "cea-emploi-stage-but-conception-d-interfaces-bdd-h-f-42547-aspx",
@@ -941,27 +837,6 @@
    "source": "cea",
    "statut": "verifier",
    "note": "Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
-   "id": "cea-ydes-pour-les-memoires-de-nouvelle-generation-h-f-42175-aspx",
-   "titre": "Ingénierie des semi-conducteurs oxydes pour les mémoires de nouvelle génération",
-   "entreprise": "CEA",
-   "ville": "Grenoble (38)",
-   "region": "Auvergne-Rhône-Alpes",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Avril 2027 (ajustable)",
-   "niveau": "Bac+2 / Bac+3",
-   "specs": [
-    "Avionique",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-ingenierie-des-semi-conducteurs-oxydes-pour-les-memoires-de-nouvelle-generation-h-f_42175.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
    "id": "cea-re-des-equipements-d-inspection-par-rx-saclay-h-f-42057-aspx",
@@ -1026,27 +901,6 @@
    "source": "cea",
    "statut": "ok",
    "note": ""
-  },
-  {
-   "id": "cea-pour-le-stockage-des-isotopes-de-l-hydrogene-h-f-41653-aspx",
-   "titre": "Stage - Bac+2/+3 - Etudes d’hydrures métalliques pour le stockage des isotopes de l'hydrogène",
-   "entreprise": "CEA",
-   "ville": "Salives (21)",
-   "region": "Bourgogne-Franche-Comté",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2 / Bac+3",
-   "specs": [
-    "Avionique",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-bac-2-3-etudes-d-hydrures-metalliques-pour-le-stockage-des-isotopes-de-l-hydrogene-h-f_41653.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "ok",
-   "note": "Demandez une durée de 4 mois au plus."
   },
   {
    "id": "cea-rection-de-chantier-en-projet-de-construction-h-f-41605-aspx",
@@ -1242,60 +1096,61 @@
  ],
  "stats": {
   "thales": {
-   "annonces_lues": 92,
-   "retenues": 21,
+   "annonces_lues": 84,
+   "retenues": 19,
    "rejets": {
     "durée inconnue": 4,
-    "titre écarté": 39,
-    "niveau": 19,
-    "durée": 8
+    "titre écarté": 36,
+    "niveau": 18,
+    "durée": 7
    }
   },
   "airbus": {
-   "annonces_lues": 22,
-   "retenues": 13,
+   "annonces_lues": 16,
+   "retenues": 9,
    "rejets": {
-    "niveau": 4,
     "titre écarté": 4,
-    "durée": 1
+    "durée": 1,
+    "niveau": 2
    }
   },
   "daher": {
-   "annonces_lues": 10,
+   "annonces_lues": 12,
    "retenues": 0,
    "rejets": {
-    "titre écarté": 8,
-    "durée": 1,
-    "contrat": 1
+    "titre écarté": 9,
+    "contrat": 2,
+    "durée": 1
    }
   },
   "dassault": {
-   "annonces_lues": 33,
-   "retenues": 6,
+   "annonces_lues": 29,
+   "retenues": 4,
    "rejets": {
-    "niveau": 24,
+    "niveau": 22,
     "domaine/contrat": 1,
     "période": 1,
     "durée": 1
    }
   },
   "sabena": {
-   "annonces_lues": 9,
+   "annonces_lues": 10,
    "retenues": 1,
    "rejets": {
     "durée": 2,
     "titre écarté": 4,
     "période": 1,
-    "durée inconnue": 1
+    "durée inconnue": 1,
+    "domaine/contrat": 1
    }
   },
   "liebherr": {
-   "annonces_lues": 19,
+   "annonces_lues": 21,
    "retenues": 2,
    "rejets": {
-    "niveau": 8,
-    "durée inconnue": 4,
-    "titre écarté": 4,
+    "niveau": 12,
+    "durée inconnue": 3,
+    "titre écarté": 3,
     "durée": 1
    }
   },
@@ -1305,18 +1160,19 @@
    "rejets": {}
   },
   "cea": {
-   "annonces_lues": 356,
-   "retenues": 13,
+   "annonces_lues": 334,
+   "retenues": 11,
    "rejets": {
-    "niveau": 100,
-    "titre écarté": 232,
-    "durée": 5,
+    "titre écarté": 212,
+    "niveau": 101,
+    "durée": 4,
     "pas un stage": 1,
     "période": 1
    }
   }
  },
  "erreurs": [
-  "accueil https://thales.wd3.myworkdayjobs.com/Careers: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/Careers"
+  "accueil https://thales.wd3.myworkdayjobs.com/Careers: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/Careers",
+  "accueil https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus"
  ]
 }
