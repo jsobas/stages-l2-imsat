@@ -1,5 +1,5 @@
 {
- "maj": "14 décembre 2026",
+ "maj": "21 décembre 2026",
  "offres": [
   {
    "id": "thales-aubin-stage-technicien-mthodes-industrielles-f-h-r0345137-1",
@@ -165,27 +165,6 @@
    "note": "Demandez une durée d'au moins 8 semaines."
   },
   {
-   "id": "thales-chnicien-data-analyst-et-amlioration-continue-h-f-r0345566-1",
-   "titre": "Stage – Technicien – Data Analyst et Amélioration Continue",
-   "entreprise": "Thales",
-   "ville": "Cannes (06)",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "bm": false,
-   "duree": "4 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2",
-   "specs": [
-    "Avionique",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Cannes/Stage---Technicien---Data-Analyst-et-Amlioration-Continue----H-F-_R0345566-1",
-   "publie": "02/11/2026",
-   "source": "thales",
-   "statut": "ok",
-   "note": ""
-  },
-  {
    "id": "thales-e-modules-de-formation-pour-des-quipements-rf-f-h-r0344759-1",
    "titre": "STAGE – Technicien Création de modules de formation pour des équipements RF",
    "entreprise": "Thales",
@@ -308,26 +287,6 @@
    "note": ""
   },
   {
-   "id": "thales-age-conception-mcanique-et-simulation-thermique-f-h-r0342130",
-   "titre": "STAGE - Conception mécanique et Simulation Thermique",
-   "entreprise": "Thales",
-   "ville": "La Ferté-Saint-Aubin (45)",
-   "region": "Centre-Val de Loire",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/STAGE---Conception-mcanique-et-Simulation-Thermique-F-H_R0342130",
-   "publie": "19/11/2026",
-   "source": "thales",
-   "statut": "ok",
-   "note": ""
-  },
-  {
    "id": "thales-ration-bancs-de-tests-calculateurs-avioniques-f-h-r0346528-1",
    "titre": "STAGE - Mise au point et intégration bancs de tests calculateurs avioniques",
    "entreprise": "Thales",
@@ -366,28 +325,6 @@
    "source": "thales",
    "statut": "ok",
    "note": "Demandez une durée de 4 mois au plus."
-  },
-  {
-   "id": "airbus-area-snr-2027-maintenance-industrielle-all-gender-jr10434233",
-   "titre": "SNR 2027 - Maintenance Industrielle (ALL GENDER)",
-   "entreprise": "Airbus Atlantic",
-   "ville": "Nantes (44)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "4 à 8 semaines",
-   "debut": "Non précisé",
-   "niveau": "Non précisé",
-   "specs": [
-    "Avionique",
-    "Systèmes embarqués",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Nantes-Area/SNR-2027---Maintenance-Industrielle--ALL-GENDER-_JR10434233",
-   "publie": "05/11/2026",
-   "source": "airbus",
-   "statut": "verifier",
-   "note": "Demandez une durée d'au moins 8 semaines. Niveau non précisé dans l'annonce."
   },
   {
    "id": "airbus-e-gestion-interne-lyce-airbus-atlantic-all-gender-jr10447502",
@@ -431,7 +368,7 @@
    "note": "Demandez une durée d'au moins 8 semaines."
   },
   {
-   "id": "airbus-2027-ingnieur-en-amlioration-continue-all-gender-jr10438609",
+   "id": "airbus-2027-ingnieur-en-amlioration-continue-all-gender-jr10438601",
    "titre": "Stage 2027 - Technicien Amélioration Continue (ALL GENDER)",
    "entreprise": "Airbus Atlantic",
    "ville": "Méaulte (80)",
@@ -444,8 +381,8 @@
     "Structure"
    ],
    "resume": "",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Maulte-Area/Stage-2027---Ingnieur-en-Amlioration-Continue--ALL-GENDER-_JR10438609",
-   "publie": "17/11/2026",
+   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Maulte-Area/Stage-2027---Ingnieur-en-Amlioration-Continue--ALL-GENDER-_JR10438601",
+   "publie": "15/12/2026",
    "source": "airbus",
    "statut": "verifier",
    "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
@@ -594,6 +531,26 @@
    "note": ""
   },
   {
+   "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85950-fr-3714342",
+   "titre": "STAGE -Développement d'un outil de conception intégré pour les vannes des systèmes d'air",
+   "entreprise": "Liebherr-Aerospace Toulouse",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "Non précisé",
+   "niveau": "Non précisé",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.liebherr.com/fr-fr/j/carrière/offres-demploi/85950-fr-3714342",
+   "publie": "",
+   "source": "liebherr",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Niveau non précisé dans l'annonce."
+  },
+  {
    "id": "liebherr-iebherr-com-fr-fr-j-carriere-offres-demploi-85297-fr-3714342",
    "titre": "STAGE - Spécification, modélisation et tests de fonctionnalités embarquées",
    "entreprise": "Liebherr-Aerospace Toulouse",
@@ -614,6 +571,67 @@
    "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible. Niveau non précisé dans l'annonce."
   },
   {
+   "id": "latecoere-ement-de-l-apos-intranet-ing-c3-a9nierie-avec-ia-1466313033",
+   "titre": "Stage - Développement de l'intranet Ingénierie avec IA",
+   "entreprise": "Latécoère",
+   "ville": "Toulouse (31)",
+   "region": "Occitanie",
+   "bm": false,
+   "duree": "4 à 6 mois",
+   "debut": "À partir de fevrier 2027",
+   "niveau": "Bac+3",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://careers.latecoere.aero/job/Toulouse-Head-Office-Stage-D%C3%A9veloppement-de-l&apos;intranet-Ing%C3%A9nierie-avec-IA/1466313033/",
+   "publie": "",
+   "source": "latecoere",
+   "statut": "ok",
+   "note": "Demandez une durée de 4 mois au plus."
+  },
+  {
+   "id": "cea-la-surete-des-transports-de-matieres-radioactives-42681-aspx",
+   "titre": "STAGE-Amélioration de la définition des contenus pour la sûreté des transports de matières radioactives",
+   "entreprise": "CEA",
+   "ville": "Saint Paul Lez Durances (13)",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "bm": false,
+   "duree": "4 à 5 mois",
+   "debut": "Mars 2026 (ajustable)",
+   "niveau": "Bac+2 / Bac+3",
+   "specs": [
+    "Avionique"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-amelioration-de-la-definition-des-contenus-pour-la-surete-des-transports-de-matieres-radioactives-_42681.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
+   "id": "cea-stage-but3eme-annee-pilotage-monitoring-iiot-h-f-41924-aspx",
+   "titre": "Stage - BUT3ème année - Pilotage & Monitoring IIoT",
+   "entreprise": "CEA",
+   "ville": "Le Bourget Du Lac (73)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Mars 2027 (ajustable)",
+   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "specs": [
+    "Avionique",
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but3eme-annee-pilotage-monitoring-iiot-h-f_41924.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
    "id": "cea-ploi-emploi-stage-but-traitements-des-donnees-h-f-42070-aspx",
    "titre": "STAGE - BUT - Traitements des données",
    "entreprise": "CEA",
@@ -628,47 +646,6 @@
    ],
    "resume": "",
    "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but-traitements-des-donnees-h-f_42070.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
-   "id": "cea-technicien-genie-chimique-genie-des-procedes-h-f-42839-aspx",
-   "titre": "Stage - Technicien Génie Chimique Génie des Procédés",
-   "entreprise": "CEA",
-   "ville": "Bagnols Sur Ceze (30)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Mars 2027 (ajustable)",
-   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
-   "specs": [
-    "Avionique",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-technicien-genie-chimique-genie-des-procedes-h-f_42839.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
-   "id": "cea-oi-emploi-stage-technicien-en-experimentation-h-f-42627-aspx",
-   "titre": "Stage - Technicien en expérimentation",
-   "entreprise": "CEA",
-   "ville": "Chusclan (30)",
-   "region": "Occitanie",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Fevrier 2027 (ajustable)",
-   "niveau": "Bac+2 / Bac+3",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-technicien-en-experimentation-h-f_42627.aspx",
    "publie": "",
    "source": "cea",
    "statut": "verifier",
@@ -696,26 +673,6 @@
    "note": "Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
-   "id": "cea-la-surete-des-transports-de-matieres-radioactives-42681-aspx",
-   "titre": "STAGE-Amélioration de la définition des contenus pour la sûreté des transports de matières radioactives",
-   "entreprise": "CEA",
-   "ville": "Saint Paul Lez Durances (13)",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "bm": false,
-   "duree": "4 à 5 mois",
-   "debut": "Mars 2026 (ajustable)",
-   "niveau": "Bac+2 / Bac+3",
-   "specs": [
-    "Avionique"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-amelioration-de-la-definition-des-contenus-pour-la-surete-des-transports-de-matieres-radioactives-_42681.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
    "id": "cea-i-emploi-stage-but-reflecteur-solaire-10-suns-h-f-42767-aspx",
    "titre": "Stage BUT - Réflecteur solaire 10 suns",
    "entreprise": "CEA",
@@ -736,25 +693,25 @@
    "note": "Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
-   "id": "cea-stage-but3eme-annee-pilotage-monitoring-iiot-h-f-41924-aspx",
-   "titre": "Stage - BUT3ème année - Pilotage & Monitoring IIoT",
+   "id": "cea-ydes-pour-les-memoires-de-nouvelle-generation-h-f-42175-aspx",
+   "titre": "Ingénierie des semi-conducteurs oxydes pour les mémoires de nouvelle génération",
    "entreprise": "CEA",
-   "ville": "Le Bourget Du Lac (73)",
+   "ville": "Grenoble (38)",
    "region": "Auvergne-Rhône-Alpes",
    "bm": false,
-   "duree": "3 mois",
-   "debut": "Mars 2027 (ajustable)",
-   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "duree": "4 à 6 mois",
+   "debut": "Avril 2027 (ajustable)",
+   "niveau": "Bac+2",
    "specs": [
     "Avionique",
     "Structure"
    ],
    "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but3eme-annee-pilotage-monitoring-iiot-h-f_41924.aspx",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-ingenierie-des-semi-conducteurs-oxydes-pour-les-memoires-de-nouvelle-generation-h-f_42175.aspx",
    "publie": "",
    "source": "cea",
    "statut": "verifier",
-   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
    "id": "cea-rection-de-chantier-en-projet-de-construction-h-f-41605-aspx",
@@ -765,7 +722,7 @@
    "bm": false,
    "duree": "2 à 3 mois",
    "debut": "Non précisé",
-   "niveau": "Bac+3",
+   "niveau": "Bac+2 / Bac+3",
    "specs": [
     "Avionique",
     "Systèmes embarqués",
@@ -950,21 +907,20 @@
  ],
  "stats": {
   "thales": {
-   "annonces_lues": 78,
-   "retenues": 19,
+   "annonces_lues": 70,
+   "retenues": 17,
    "rejets": {
-    "durée inconnue": 4,
-    "titre écarté": 33,
+    "durée inconnue": 3,
+    "titre écarté": 28,
     "niveau": 17,
     "durée": 5
    }
   },
   "airbus": {
-   "annonces_lues": 12,
+   "annonces_lues": 11,
    "retenues": 6,
    "rejets": {
     "titre écarté": 3,
-    "durée": 1,
     "niveau": 2
    }
   },
@@ -977,50 +933,51 @@
    }
   },
   "dassault": {
-   "annonces_lues": 29,
+   "annonces_lues": 26,
    "retenues": 4,
    "rejets": {
-    "niveau": 22,
+    "durée": 2,
+    "niveau": 18,
     "domaine/contrat": 1,
-    "période": 1,
-    "durée": 1
+    "période": 1
    }
   },
   "sabena": {
-   "annonces_lues": 9,
+   "annonces_lues": 8,
    "retenues": 1,
    "rejets": {
-    "durée": 2,
     "période": 1,
     "titre écarté": 1,
-    "durée inconnue": 1,
+    "durée inconnue": 2,
     "domaine/contrat": 3
    }
   },
   "liebherr": {
    "annonces_lues": 20,
-   "retenues": 1,
+   "retenues": 2,
    "rejets": {
-    "durée inconnue": 6,
-    "niveau": 9,
-    "titre écarté": 3,
-    "durée": 1
+    "durée inconnue": 5,
+    "niveau": 10,
+    "durée": 1,
+    "titre écarté": 2
    }
   },
   "latecoere": {
-   "annonces_lues": 2,
-   "retenues": 0,
+   "annonces_lues": 6,
+   "retenues": 1,
    "rejets": {
+    "niveau": 2,
+    "durée inconnue": 1,
     "durée": 1,
     "domaine/contrat": 1
    }
   },
   "cea": {
-   "annonces_lues": 257,
-   "retenues": 8,
+   "annonces_lues": 220,
+   "retenues": 7,
    "rejets": {
-    "titre écarté": 168,
-    "niveau": 73,
+    "titre écarté": 148,
+    "niveau": 57,
     "pas un stage": 1,
     "durée": 3,
     "période": 1
@@ -1028,7 +985,6 @@
   }
  },
  "erreurs": [
-  "accueil https://thales.wd3.myworkdayjobs.com/Careers: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/Careers",
-  "accueil https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus"
+  "accueil https://thales.wd3.myworkdayjobs.com/Careers: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/Careers"
  ]
 }
