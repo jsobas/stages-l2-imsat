@@ -1,5 +1,5 @@
 {
- "maj": "21 décembre 2026",
+ "maj": "28 décembre 2026",
  "offres": [
   {
    "id": "thales-aubin-stage-technicien-mthodes-industrielles-f-h-r0345137-1",
@@ -226,27 +226,6 @@
    "note": ""
   },
   {
-   "id": "thales-stagiaire-technicien-mesure-pour-tir-de-dtonique-r0341708-1",
-   "titre": "Stagiaire – Technicien mesure pour tir de détonique",
-   "entreprise": "Thales",
-   "ville": "La Ferté-Saint-Aubin (45)",
-   "region": "Centre-Val de Loire",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Non précisé",
-   "niveau": "Bac+2",
-   "specs": [
-    "Avionique",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/La-Fert-Saint-Aubin/Stagiaire---Technicien-mesure-pour-tir-de-dtonique_R0341708-1",
-   "publie": "12/10/2026",
-   "source": "thales",
-   "statut": "ok",
-   "note": "Demandez une durée de 4 mois au plus."
-  },
-  {
    "id": "thales-la-fert-saint-aubin-stage-hse-radioprotection-f-h-r0344280-1",
    "titre": "STAGE - HSE Radioprotection",
    "entreprise": "Thales",
@@ -406,26 +385,6 @@
    "source": "airbus",
    "statut": "verifier",
    "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
-   "id": "airbus-i-maintenance-obsolescence-via-skywise-all-gender-jr10444443",
-   "titre": "STAGE 2027 -Automatisation suivi maintenance & obsolescence via Skywise (ALL GENDER)",
-   "entreprise": "Airbus Atlantic",
-   "ville": "Saint Nazaire (44)",
-   "region": "Pays de la Loire",
-   "bm": false,
-   "duree": "3 à 4 mois",
-   "debut": "Mars 2027 (ajustable)",
-   "niveau": "Bac+2 / Bac+3",
-   "specs": [
-    "Systèmes embarqués"
-   ],
-   "resume": "",
-   "url": "https://ag.wd3.myworkdayjobs.com/fr-FR/Airbus/job/Saint-Nazaire-Area/STAGE-2027--Automatisation-suivi-maintenance---obsolescence-via-Skywise--ALL-GENDER-_JR10444443",
-   "publie": "21/10/2026",
-   "source": "airbus",
-   "statut": "verifier",
-   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
    "id": "dassault-filiere-essais-mastics-d-etancheite-aeronautiques-16092-aspx",
@@ -591,6 +550,26 @@
    "note": "Demandez une durée de 4 mois au plus."
   },
   {
+   "id": "cea-ploi-emploi-stage-but-traitements-des-donnees-h-f-42070-aspx",
+   "titre": "STAGE - BUT - Traitements des données",
+   "entreprise": "CEA",
+   "ville": "Le Bourget du Lac (73)",
+   "region": "Auvergne-Rhône-Alpes",
+   "bm": false,
+   "duree": "3 mois",
+   "debut": "Fevrier 2027 (ajustable)",
+   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
+   "specs": [
+    "Structure"
+   ],
+   "resume": "",
+   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but-traitements-des-donnees-h-f_42070.aspx",
+   "publie": "",
+   "source": "cea",
+   "statut": "verifier",
+   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
+  },
+  {
    "id": "cea-la-surete-des-transports-de-matieres-radioactives-42681-aspx",
    "titre": "STAGE-Amélioration de la définition des contenus pour la sûreté des transports de matières radioactives",
    "entreprise": "CEA",
@@ -626,26 +605,6 @@
    ],
    "resume": "",
    "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but3eme-annee-pilotage-monitoring-iiot-h-f_41924.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
-   "id": "cea-ploi-emploi-stage-but-traitements-des-donnees-h-f-42070-aspx",
-   "titre": "STAGE - BUT - Traitements des données",
-   "entreprise": "CEA",
-   "ville": "Le Bourget du Lac (73)",
-   "region": "Auvergne-Rhône-Alpes",
-   "bm": false,
-   "duree": "3 mois",
-   "debut": "Fevrier 2027 (ajustable)",
-   "niveau": "Bac+2 – Bachelor universitaire de technologie (BUT)",
-   "specs": [
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-stage-but-traitements-des-donnees-h-f_42070.aspx",
    "publie": "",
    "source": "cea",
    "statut": "verifier",
@@ -693,27 +652,6 @@
    "note": "Début prévu avant mai : vérifiez si mai–août est possible."
   },
   {
-   "id": "cea-ydes-pour-les-memoires-de-nouvelle-generation-h-f-42175-aspx",
-   "titre": "Ingénierie des semi-conducteurs oxydes pour les mémoires de nouvelle génération",
-   "entreprise": "CEA",
-   "ville": "Grenoble (38)",
-   "region": "Auvergne-Rhône-Alpes",
-   "bm": false,
-   "duree": "4 à 6 mois",
-   "debut": "Avril 2027 (ajustable)",
-   "niveau": "Bac+2",
-   "specs": [
-    "Avionique",
-    "Structure"
-   ],
-   "resume": "",
-   "url": "https://www.emploi.cea.fr/offre-de-emploi/emploi-ingenierie-des-semi-conducteurs-oxydes-pour-les-memoires-de-nouvelle-generation-h-f_42175.aspx",
-   "publie": "",
-   "source": "cea",
-   "statut": "verifier",
-   "note": "Demandez une durée de 4 mois au plus. Début prévu avant mai : vérifiez si mai–août est possible."
-  },
-  {
    "id": "cea-rection-de-chantier-en-projet-de-construction-h-f-41605-aspx",
    "titre": "Stage - Bac+3 - Assistant Direction de Chantier en projet de construction",
    "entreprise": "CEA",
@@ -722,7 +660,7 @@
    "bm": false,
    "duree": "2 à 3 mois",
    "debut": "Non précisé",
-   "niveau": "Bac+2 / Bac+3",
+   "niveau": "Bac+3",
    "specs": [
     "Avionique",
     "Systèmes embarqués",
@@ -907,37 +845,38 @@
  ],
  "stats": {
   "thales": {
-   "annonces_lues": 70,
-   "retenues": 17,
+   "annonces_lues": 66,
+   "retenues": 16,
    "rejets": {
-    "durée inconnue": 3,
-    "titre écarté": 28,
-    "niveau": 17,
+    "durée inconnue": 4,
+    "titre écarté": 23,
+    "niveau": 18,
     "durée": 5
    }
   },
   "airbus": {
-   "annonces_lues": 11,
-   "retenues": 6,
+   "annonces_lues": 7,
+   "retenues": 5,
    "rejets": {
-    "titre écarté": 3,
-    "niveau": 2
+    "titre écarté": 1,
+    "niveau": 1
    }
   },
   "daher": {
-   "annonces_lues": 13,
+   "annonces_lues": 15,
    "retenues": 0,
    "rejets": {
-    "titre écarté": 9,
-    "contrat": 4
+    "niveau": 1,
+    "contrat": 6,
+    "titre écarté": 8
    }
   },
   "dassault": {
    "annonces_lues": 26,
    "retenues": 4,
    "rejets": {
-    "durée": 2,
     "niveau": 18,
+    "durée": 2,
     "domaine/contrat": 1,
     "période": 1
    }
@@ -953,33 +892,32 @@
    }
   },
   "liebherr": {
-   "annonces_lues": 20,
+   "annonces_lues": 22,
    "retenues": 2,
    "rejets": {
-    "durée inconnue": 5,
-    "niveau": 10,
+    "niveau": 12,
+    "durée inconnue": 4,
     "durée": 1,
-    "titre écarté": 2
+    "titre écarté": 3
    }
   },
   "latecoere": {
-   "annonces_lues": 6,
+   "annonces_lues": 7,
    "retenues": 1,
    "rejets": {
-    "niveau": 2,
+    "niveau": 4,
     "durée inconnue": 1,
-    "durée": 1,
     "domaine/contrat": 1
    }
   },
   "cea": {
-   "annonces_lues": 220,
-   "retenues": 7,
+   "annonces_lues": 221,
+   "retenues": 6,
    "rejets": {
     "titre écarté": 148,
-    "niveau": 57,
+    "niveau": 56,
+    "durée": 6,
     "pas un stage": 1,
-    "durée": 3,
     "période": 1
    }
   }
